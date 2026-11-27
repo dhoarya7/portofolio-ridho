@@ -432,7 +432,7 @@ window.SITE = {
           summary:
             'Mengembangkan aplikasi berbasis web melalui penerapan antarmuka, logika pemrograman terstruktur, serta pengorganisasian kode dan sumber daya. Proses pengembangan juga mencakup penggunaan library dan komponen yang tersedia dengan memperhatikan guidelines serta best practices dalam penulisan kode.',
 
-          image: 'assets/certificates/Sertifikat_JWD.JPEG',
+          image: 'assets/certificates/sertifikatjwd.jpeg',
 
           imageAlt: 'Sertifikat kompetensi Junior Web Developer BNSP',
 
@@ -464,7 +464,7 @@ window.SITE = {
             'Mengembangkan desain berdasarkan kebutuhan pengembangan, termasuk mengubah fitur Lanjut Belajar menjadi Lihat Jadwal Kelas dan menambahkan halaman Jadwal Kelas.',
           ],
 
-          image: 'assets/certificates/Sertifikasi BNSP_UIUX.jpeg',
+          image: 'assets/certificates/sertifikasibnspuiux.jpeg',
 
           imageAlt: 'Sertifikat kompetensi BNSP bidang Desain Grafis dan Desain Komunikasi dengan skema UI/UX Design',
 
@@ -513,7 +513,7 @@ window.SITE = {
             'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk meningkatkan kemampuan pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
           ],
 
-          image: 'assets/certificates/Sertifikat_MSIB_Full Stack Web Development.jpg',
+          image: 'assets/certificates/sertifikatmsibfullstackwebdevelopment.jpg',
 
           imageAlt: 'Sertifikat penyelesaian program MSIB Batch 7 Full Stack Web Development LearningX',
 
@@ -532,7 +532,7 @@ window.SITE = {
             'Sertifikat hasil pengukuran kemampuan bahasa Inggris yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
 
 
-          image: 'assets/certificates/toefl.PNG',
+          image: 'assets/certificates/toefl.png',
 
           imageAlt: 'Sertifikat TOEFL',
 
@@ -564,7 +564,7 @@ window.SITE = {
 
             'Memahami sintaks, parameter, kelebihan, dan keterbatasan setiap fungsi Lookup, termasuk perbedaan pencarian vertikal dan horizontal serta fleksibilitas penggunaan INDEX + MATCH dan XLOOKUP.',
           ],
-          image: 'assets/certificates/RIDHO ARYA.jpg',
+          image: 'assets/certificates/ridhoarya.jpg',
           imageAlt: 'Dokumentasi pelatihan Microsoft Excel — Master Lookup Training',
 
           tags: ['Microsoft Excel', 'Data Management', 'Data Processing', 'VLOOKUP', 'HLOOKUP', 'INDEX', 'MATCH', 'INDEX + MATCH', 'XLOOKUP', 'Spreadsheet', 'Lookup Functions', 'Study Case', 'Data Retrieval', '2026'],
@@ -593,7 +593,7 @@ window.SITE = {
             'User-Centered Design: Menerapkan pendekatan perancangan yang berorientasi pada kebutuhan pengguna dengan mempertimbangkan kemudahan penggunaan, kejelasan informasi, dan pengalaman interaksi.',
           ],
 
-          image: 'assets/certificates/Sertifikat UIUX Learning X.jpg',
+          image: 'assets/certificates/sertifikatuiuxlearningx.jpg',
 
           imageAlt: 'Sertifikat pelatihan UI/UX Design and Development LearningX',
 
@@ -624,7 +624,7 @@ window.SITE = {
             'Game Animation Application: Memahami penerapan animasi 3D dalam pengembangan game untuk mendukung visualisasi, interaksi, dan pengalaman pengguna.',
           ],
 
-          image: 'assets/certificates/Sertifikat 3D Learning X.jpg',
+          image: 'assets/certificates/sertifikat3dlearningx.jpg',
 
           imageAlt: 'Sertifikat pelatihan 3D Game Animation LearningX',
 
@@ -797,7 +797,7 @@ window.SITE = {
           summary:
             'Kegiatan KKN MAs di Selat Guntung menjadi pengalaman pembelajaran langsung di tengah masyarakat. Melalui kegiatan ini, diperoleh pengalaman dalam pengabdian masyarakat, interaksi sosial, serta keterlibatan dalam program Kuliah Kerja Nyata.',
 
-          image: 'assets/certificates/KKN.PNG',
+          image: 'assets/certificates/kkn.png',
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
           tags: ['Peserta KKN', 'KKN Muhammadiyah Aisyiyah', 'Pengabdian Masyarakat', 'Community Engagement'],
           demo: '',
@@ -837,7 +837,7 @@ window.SITE = {
             'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk meningkatkan kemampuan pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
           ],
 
-          image: 'assets/certificates/Sertifikat_MSIB_Full Stack Web Development.jpg',
+          image: 'assets/certificates/sertifikatmsibfullstackwebdevelopment.jpg',
 
           imageAlt: 'Sertifikat penyelesaian program MSIB Batch 7 Full Stack Web Development LearningX',
 
