@@ -163,7 +163,7 @@ window.SITE = {
     endpoint: '',
     subject: 'Pesan dari Portofolio Ridho Arya Farliando',
   },
-    cv: {
+  cv: {
     eyebrow: 'Digital Curriculum Vitae',
     title: 'Get to Know Me Better',
     description: 'Pindai QR Code atau klik tombol untuk melihat CV saya.',
@@ -528,9 +528,7 @@ window.SITE = {
           title: 'TOEFL — UPT Bahasa Universitas Muhammadiyah Riau',
 
           description: 'Sertifikat TOEFL yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
-            summary:
-            'Sertifikat hasil pengukuran kemampuan bahasa Inggris yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
-
+          summary: 'Sertifikat hasil pengukuran kemampuan bahasa Inggris yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
 
           image: 'assets/certificates/toefl.png',
 
@@ -635,7 +633,7 @@ window.SITE = {
           repo: '',
         },
 
-         {
+        {
           title: 'Seminar Data Analysis — Data is The New OiL',
 
           description: 'Mengikuti Seminar Data Analysis sebagai peserta dengan tema "Data is The New Oil" yang membahas prospek profesi Data Analyst serta peran analisis data dalam mengikuti perkembangan teknologi di era digital.',
@@ -649,24 +647,13 @@ window.SITE = {
             'Perkembangan Teknologi dan Data : Memperluas wawasan mengenai pentingnya data dalam era digital melalui tema "Data is The New Oil" yang menyoroti nilai strategis data dalam perkembangan teknologi.',
 
             'Pengembangan Wawasan : Memperoleh perspektif tambahan mengenai bidang analisis data dan peluang pengembangan kompetensi yang relevan dengan disiplin ilmu Sistem Informasi.',
-
           ],
 
           image: 'assets/certificates/dataanalis.png',
 
           imageAlt: 'Sertifikat Peserta Data Analyst',
 
-           tags: [
-            'Seminar',
-            'Data Analysis',
-            'Data Analyst',
-            'Data is The New Oil',
-            'Technology Trends',
-            'Digital Era',
-            'Information Systems',
-            'Professional Development',
-            'Participant'
-          ],
+          tags: ['Seminar', 'Data Analysis', 'Data Analyst', 'Data is The New Oil', 'Technology Trends', 'Digital Era', 'Information Systems', 'Professional Development', 'Participant'],
           demo: '',
 
           repo: '',
