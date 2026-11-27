@@ -1,0 +1,138 @@
+/* ==========================================================
+   FOOTER — palet Slate & Teal
+   ========================================================== */
+
+.site-footer {
+  position: relative;
+  padding-top: 64px;
+
+  /* Warm ivory to soft blush */
+  background: linear-gradient(180deg, #f7f9fb 0%, #f1f5f8 48%, #e9eff3 100%);
+
+  border-top: 1px solid rgba(15, 92, 110, 0.22);
+  color: #1b2a36;
+}
+
+/* Footer layout */
+.site-footer__inner {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 820px) {
+  .site-footer__inner {
+    grid-template-columns: 1.4fr 0.8fr 0.8fr;
+  }
+}
+
+/* Brand */
+.site-footer .logo {
+  color: #14212b;
+  font-weight: 800;
+  font-size: 1.4rem;
+  letter-spacing: -0.035em;
+}
+
+.site-footer .logo__dot {
+  color: #0f5c6e;
+}
+
+/* Description */
+.site-footer__desc {
+  margin-top: 14px;
+  max-width: 42ch;
+  color: #566574;
+  line-height: 1.8;
+}
+
+/* Navigation and social links */
+.site-footer__nav ul,
+.site-footer__social {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.site-footer__nav a,
+.site-footer__social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #566574;
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease,
+    transform 0.25s ease;
+}
+
+.site-footer__nav a:hover,
+.site-footer__social a:hover {
+  color: #0f5c6e;
+  transform: translateX(4px);
+}
+
+/* Bottom section */
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  margin-top: 48px;
+  padding: 24px 0 32px;
+
+  border-top: 1px solid rgba(15, 92, 110, 0.18);
+
+  color: #566574;
+  font-size: 0.92rem;
+}
+
+/* Back to top */
+.site-footer .btn--ghost {
+  background: rgba(255, 255, 255, 0.85);
+  color: #14212b;
+  border: 1px solid rgba(15, 92, 110, 0.25);
+  box-shadow: 0 5px 16px rgba(115, 69, 87, 0.06);
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.site-footer .btn--ghost:hover {
+  background: #e4f0f3;
+  color: #0f5c6e;
+  border-color: #5fa3b4;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .site-footer {
+    padding-top: 48px;
+  }
+
+  .site-footer__inner {
+    gap: 30px;
+  }
+
+  .site-footer__bottom {
+    margin-top: 36px;
+    padding: 20px 0 28px;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .site-footer__nav a,
+  .site-footer__social a,
+  .site-footer .btn--ghost {
+    transition: none;
+  }
+}

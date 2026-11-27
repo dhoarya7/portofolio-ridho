@@ -1,0 +1,544 @@
+/* ==========================================================
+   theme.css
+   PALET "SLATE & TEAL" — profesional, bersih, mudah diganti.
+   Warna utama dapat diganti lewat meta.colors di js/data.js.
+   Letakkan file ini setelah seluruh CSS utama.
+   ========================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Main background */
+  --bg: #f7f9fb;
+  --bg-2: #eef3f6;
+
+  /* Card and surface */
+  --surface: #ffffff;
+  --surface-2: #eef3f6;
+
+  /* Borders */
+  --line: rgba(15, 92, 110, 0.16);
+  --line-2: rgba(15, 92, 110, 0.28);
+
+  /* Typography */
+  --text: #1b2a36;
+  --muted: #566574;
+  --faint: #8391a0;
+
+  /* Accent */
+  --violet: #0f5c6e;
+  --violet-2: #3a8ca0;
+  --cyan: #2f8397;
+  --blue: #0f5c6e;
+
+  /* Gradients */
+  --grad: linear-gradient(90deg, #0f5c6e 0%, #3a8ca0 100%);
+  --btn-grad: linear-gradient(135deg, #0f5c6e 0%, #1b7185 100%);
+
+  /* Sistem kartu — satu aturan untuk semua kartu */
+  --card-bg: #ffffff;
+  --card-radius: 16px;
+  --card-pad: 20px;
+  --card-border: 1px solid rgba(15, 92, 110, 0.14);
+  --card-shadow: 0 1px 2px rgba(20, 33, 43, 0.05), 0 8px 24px -16px rgba(20, 33, 43, 0.18);
+  --card-shadow-hover: 0 1px 2px rgba(20, 33, 43, 0.06), 0 18px 36px -18px rgba(15, 92, 110, 0.35);
+}
+
+/* ---------- GLOBAL ---------- */
+
+body {
+  background: var(--bg) !important;
+  color: var(--text);
+}
+
+.bg-fx {
+  background:
+    radial-gradient(1000px 650px at 8% 20%, rgba(95, 163, 180, 0.2), transparent 65%), radial-gradient(900px 600px at 95% 85%, rgba(188, 217, 224, 0.28), transparent 65%), linear-gradient(180deg, #f7f9fb 0%, #eef3f6 100%) !important;
+}
+
+.bg-fx__stars {
+  opacity: 0.12;
+}
+
+:focus-visible {
+  outline-color: #2f8397;
+}
+
+.text-grad {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- BUTTON ---------- */
+
+.btn--primary {
+  background: var(--btn-grad);
+  color: #fff;
+  box-shadow: 0 10px 25px -12px rgba(15, 92, 110, 0.55);
+}
+
+.btn--primary:hover {
+  box-shadow: 0 15px 30px -12px rgba(15, 92, 110, 0.65);
+}
+
+.btn--ghost {
+  background: #fff;
+  border-color: rgba(15, 92, 110, 0.28);
+  color: var(--text);
+}
+
+.btn--ghost:hover {
+  background: #e4f0f3;
+  border-color: #2f8397;
+}
+
+/* ---------- SECTION ---------- */
+
+.section__title,
+.journey__title {
+  color: #14212b !important;
+}
+
+.section__sub {
+  color: var(--muted);
+}
+
+/* ---------- HEADER / NAVBAR ---------- */
+
+.dock {
+  background: rgba(255, 249, 249, 0.88);
+  border-color: rgba(15, 92, 110, 0.22);
+  box-shadow: 0 12px 35px -16px rgba(20, 33, 43, 0.25);
+}
+
+.dock__link {
+  color: #3b4a57;
+}
+
+.dock__link:hover {
+  background: #e4f0f3;
+  color: #0f5c6e;
+}
+
+.dock__link[aria-current='true'] {
+  color: #fff;
+  background: #1b6b7e;
+  box-shadow: inset 0 0 0 1px rgba(15, 92, 110, 0.2);
+}
+
+.dock__sep {
+  background: rgba(15, 92, 110, 0.2);
+}
+
+.dock__btn {
+  background: #fff;
+  border-color: rgba(15, 92, 110, 0.2);
+  color: #0f5c6e;
+}
+
+.dock__btn:hover {
+  color: #0a4352;
+  background: #e4f0f3;
+  border-color: #5fa3b4;
+}
+
+.dock__btn[aria-pressed='true'] {
+  color: #0f5c6e;
+  border-color: #5fa3b4;
+  background: #e4f0f3;
+}
+
+.dock__btn::after {
+  color: #fff;
+  background: #14212b;
+  border-color: #0f5c6e;
+}
+
+/* ---------- HERO ---------- */
+
+.hero__name {
+  color: #14212b !important;
+}
+
+.hero__role {
+  color: #0f5c6e !important;
+}
+
+.hero__caret {
+  background: #2f8397;
+}
+
+.findme__label {
+  color: #0f5c6e;
+}
+
+.social-icon {
+  background: #fff;
+  border-color: rgba(15, 92, 110, 0.22);
+  color: #0f5c6e;
+}
+
+.social-icon:hover {
+  color: #fff;
+  border-color: #1b6b7e;
+  background: #1b6b7e;
+  box-shadow: 0 10px 24px -10px rgba(15, 92, 110, 0.55);
+}
+
+.hero__stage::before {
+  background: radial-gradient(closest-side, rgba(95, 163, 180, 0.42), transparent 75%);
+}
+
+/* ---------- LANYARD ---------- */
+
+.id-card__body {
+  background: #eef3f6;
+  border-color: rgba(15, 92, 110, 0.3);
+  box-shadow: 0 30px 60px -20px rgba(20, 33, 43, 0.3);
+}
+
+.id-card__slot {
+  background: #14212b;
+}
+
+.lanyard__hint {
+  color: #0f5c6e;
+  border-color: rgba(15, 92, 110, 0.4);
+  background: rgba(95, 163, 180, 0.15);
+}
+
+.lanyard__nudge {
+  color: #566574;
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(15, 92, 110, 0.25);
+}
+
+.lanyard__nudge:hover {
+  color: #0f5c6e;
+  border-color: #5fa3b4;
+}
+
+/* ---------- ABOUT ---------- */
+
+.about__intro::before {
+  background: linear-gradient(180deg, #0f5c6e, #bcd9e0);
+}
+
+.about__brand {
+  color: #0f5c6e;
+}
+
+.about__lead {
+  color: var(--muted);
+}
+
+.pillar {
+  background: linear-gradient(145deg, #ffffff, #f4f8fa);
+  border-color: rgba(15, 92, 110, 0.18);
+  box-shadow: 0 12px 30px -22px rgba(20, 33, 43, 0.2);
+}
+
+.pillar:hover {
+  border-color: rgba(15, 92, 110, 0.5);
+  box-shadow: 0 20px 40px -24px rgba(15, 92, 110, 0.35);
+}
+
+.pillar__num {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* ---------- EDUCATION & EXPERIENCE ---------- */
+
+.jcard {
+  background: linear-gradient(145deg, #ffffff, #f4f8fa);
+  border-color: rgba(15, 92, 110, 0.17);
+  box-shadow: 0 10px 25px -20px rgba(20, 33, 43, 0.3);
+}
+
+.jcard:hover {
+  border-color: rgba(15, 92, 110, 0.5);
+}
+
+.jcard__logo.is-missing {
+  background: #e4f0f3;
+  border-color: #5fa3b4;
+  color: #0f5c6e;
+}
+
+.jcard__period {
+  color: #0f5c6e;
+}
+
+.jstat {
+  background: linear-gradient(145deg, #ffffff, #eef3f6);
+  border: 1px solid rgba(15, 92, 110, 0.15);
+}
+
+.jstat::before {
+  background: linear-gradient(180deg, rgba(95, 163, 180, 0.65), rgba(15, 92, 110, 0.12) 50%, rgba(188, 217, 224, 0.6));
+}
+
+.jstat:hover {
+  box-shadow: 0 28px 50px -30px rgba(15, 92, 110, 0.4);
+}
+
+.jstat__icon {
+  background: #e4f0f3;
+  border-color: rgba(15, 92, 110, 0.15);
+  color: #0f5c6e;
+}
+
+/* ---------- PORTFOLIO ---------- */
+
+.tabs__list {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(15, 92, 110, 0.2);
+}
+
+.tab {
+  color: #566574;
+}
+
+.tab:hover {
+  color: #0f5c6e;
+  background: #e4f0f3;
+}
+
+.tab[aria-selected='true'] {
+  color: #fff;
+  background: var(--btn-grad);
+  box-shadow: 0 10px 26px -12px rgba(15, 92, 110, 0.55);
+}
+
+.pcard {
+  background: linear-gradient(145deg, #ffffff, #f4f8fa);
+  border: 1px solid rgba(15, 92, 110, 0.15);
+  box-shadow: 0 26px 50px -34px rgba(20, 33, 43, 0.25);
+}
+
+.pcard::before {
+  background: linear-gradient(135deg, rgba(95, 163, 180, 0.7), rgba(15, 92, 110, 0.15) 35%, rgba(188, 217, 224, 0.65));
+}
+
+.pcard:hover {
+  box-shadow: 0 32px 60px -30px rgba(15, 92, 110, 0.4);
+}
+
+.pcard__media {
+  background: #e4f0f3;
+  border-color: rgba(15, 92, 110, 0.2);
+}
+
+.tag {
+  color: #0f5c6e;
+  border-color: rgba(15, 92, 110, 0.3);
+  background: rgba(95, 163, 180, 0.15);
+}
+
+.pcard__btn {
+  color: #0f5c6e;
+  background: #fff;
+  border-color: rgba(15, 92, 110, 0.25);
+}
+
+.pcard__btn:hover {
+  border-color: #1b6b7e;
+  background: #e4f0f3;
+}
+
+.ph {
+  border-color: rgba(15, 92, 110, 0.25);
+  background:
+    linear-gradient(rgba(15, 92, 110, 0.04) 1px, transparent 1px) 0 0 / 26px 26px,
+    linear-gradient(90deg, rgba(15, 92, 110, 0.04) 1px, transparent 1px) 0 0 / 26px 26px,
+    #f4f8fa;
+}
+
+.ph code,
+.empty code {
+  color: #0f5c6e;
+}
+
+.empty {
+  background: #ffffff;
+  border-color: rgba(15, 92, 110, 0.3);
+}
+
+.tile {
+  background: #fff;
+  border-color: rgba(15, 92, 110, 0.2);
+}
+
+.tile:hover {
+  border-color: #5fa3b4;
+}
+
+/* ---------- CONTACT ---------- */
+
+.panel {
+  background: linear-gradient(145deg, #ffffff, #f4f8fa);
+  border-color: rgba(15, 92, 110, 0.2);
+  box-shadow: 0 15px 40px -30px rgba(20, 33, 43, 0.3);
+}
+
+.panel__title {
+  color: #0f5c6e !important;
+}
+
+.panel__head {
+  border-color: rgba(15, 92, 110, 0.18);
+}
+
+.iconbox {
+  background: #e4f0f3;
+  border-color: rgba(15, 92, 110, 0.2);
+  color: #0f5c6e;
+}
+
+.input {
+  background: #ffffff;
+  color: #14212b;
+  border-color: rgba(15, 92, 110, 0.25);
+}
+
+.input:focus {
+  border-color: #1b6b7e;
+  box-shadow: 0 0 0 3px rgba(95, 163, 180, 0.2);
+}
+
+.input::placeholder {
+  color: #8391a0;
+}
+
+.field__error {
+  color: #c25c70;
+}
+
+.cform__status.is-ok {
+  color: #4f896b;
+}
+
+.cform__status.is-err {
+  color: #c25c70;
+}
+
+.form-notice {
+  border-color: rgba(201, 151, 75, 0.5);
+  background: rgba(251, 191, 36, 0.1);
+  color: #916b32;
+}
+
+.contact-card {
+  background: #fff;
+  border-color: rgba(15, 92, 110, 0.18);
+}
+
+.contact-card:hover {
+  border-color: #5fa3b4;
+  background: #f4f8fa;
+  box-shadow: 0 20px 40px -26px rgba(15, 92, 110, 0.4);
+}
+
+.contact-card__icon {
+  background: var(--btn-grad);
+}
+
+.contact-card__go {
+  color: #0f5c6e;
+}
+
+.contact-card:hover .contact-card__go {
+  color: #0f5c6e;
+}
+
+/* ---------- MODAL ---------- */
+
+.modal::backdrop {
+  background: rgba(20, 33, 43, 0.45);
+}
+
+.modal__box {
+  background: linear-gradient(145deg, #ffffff, #eef3f6);
+  border-color: rgba(15, 92, 110, 0.25);
+  box-shadow: 0 40px 90px -30px rgba(20, 33, 43, 0.35);
+}
+
+.modal__close {
+  color: #0f5c6e;
+  background: #e4f0f3;
+  border-color: rgba(15, 92, 110, 0.25);
+}
+
+.modal__close:hover {
+  background: #bcd9e0;
+  border-color: #1b6b7e;
+}
+
+/* ---------- GLOW ---------- */
+
+.glow::before {
+  background: linear-gradient(135deg, rgba(95, 163, 180, 0.7), rgba(15, 92, 110, 0.2) 35%, rgba(188, 217, 224, 0.65));
+}
+
+/* ==========================================================
+   FOOTER — SOFT FEMININE THEME
+   ========================================================== */
+
+.site-footer {
+  position: relative;
+  background: linear-gradient(180deg, #f7f9fb 0%, #eef3f6 55%, #e6edf1 100%) !important;
+
+  color: #1b2a36 !important;
+  border-top: 1px solid rgba(15, 92, 110, 0.22) !important;
+}
+
+.site-footer::before,
+.site-footer::after {
+  background: none !important;
+  box-shadow: none !important;
+}
+
+.site-footer__brand .logo {
+  color: #14212b !important;
+}
+
+.site-footer__desc {
+  color: #566574 !important;
+}
+
+.site-footer__nav a {
+  color: #566574 !important;
+}
+
+.site-footer__nav a:hover {
+  color: #0f5c6e !important;
+}
+
+.site-footer__social a {
+  color: #0f5c6e !important;
+}
+
+.site-footer__bottom {
+  border-top: 1px solid rgba(15, 92, 110, 0.18) !important;
+}
+
+.site-footer__bottom p {
+  color: #566574 !important;
+}
+
+.site-footer .btn--ghost {
+  background: #ffffff !important;
+  color: #14212b !important;
+  border-color: rgba(15, 92, 110, 0.25) !important;
+}
+
+.site-footer .btn--ghost:hover {
+  background: #e4f0f3 !important;
+  color: #0f5c6e !important;
+  border-color: #5fa3b4 !important;
+}

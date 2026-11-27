@@ -1,0 +1,829 @@
+/* ==========================================================
+   data.js — Ridho Arya Farliando PORTFOLIO
+   Tema: Slate & Teal (profesional)
+   Bahasa: Indonesia
+   Sumber isi: CV Ridho Arya Farliando
+   ========================================================== */
+
+window.SITE = {
+  // ========================================================
+  // IDENTITAS
+  // ========================================================
+  owner: {
+    name: 'Ridho Arya Farliando',
+    brand: 'ridhoarya.com',
+    strapText: 'Ridho Arya Farliando',
+  },
+
+  // ========================================================
+  // METADATA WEBSITE & TEMA
+  // ========================================================
+  meta: {
+    title: 'Ridho Arya Farliando | Portofolio Sistem Informasi',
+
+    description:
+      'Portofolio Ridho Arya Farliando, lulusan S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Berfokus pada analisis proses bisnis, pengembangan sistem informasi berbasis web, pengelolaan data, dan perancangan UI/UX.',
+
+    themeColor: '#F7F9FB',
+
+    colors: {
+      bg: '#F7F9FB',
+      bg2: '#EEF3F6',
+      surface: '#FFFFFF',
+      surface2: '#EEF3F6',
+      text: '#1B2A36',
+      muted: '#566574',
+      accent: '#0F5C6E',
+      accent2: '#3A8CA0',
+      cyan: '#2F8397',
+    },
+  },
+
+  // ========================================================
+  // HERO SECTION
+  // ========================================================
+  hero: {
+    welcome: 'Halo, Saya Ridho Arya Farliando.',
+
+    headline: 'Business Analysis, System Development & UI/UX Design',
+
+    description:
+      'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Terbiasa mengidentifikasi permasalahan, menganalisis kebutuhan pengguna, merancang solusi digital, hingga menguji dan mengevaluasi sistem, serta mengembangkan aplikasi web dengan PHP, Laravel, dan MySQL.',
+
+    roles: ['Business Analysis', 'System Development', 'Data Management', 'UI/UX Design'],
+
+    primaryButton: 'Jelajahi Proyek Saya',
+    secondaryButton: 'Hubungi Saya',
+  },
+
+  // ========================================================
+  // NAVIGASI & LABEL SECTION
+  // ========================================================
+  labels: {
+    nav: {
+      home: 'Beranda',
+      about: 'Tentang Saya',
+      portfolio: 'Portofolio',
+      contact: 'Kontak',
+    },
+
+    aboutTitle: 'Tentang Saya',
+    educationTitle: 'Pendidikan',
+    organizationalTitle: 'Pengalaman Organisasi',
+    experienceTitle: 'Pengalaman Kerja',
+    portfolioTitle: 'Portofolio Saya',
+
+    contactTitle: 'Mari Terhubung',
+    contactPanelTitle: 'Hubungi Saya',
+
+    contactIntro: 'Memiliki proyek, peluang profesional, atau ide untuk didiskusikan? Saya terbuka untuk menjalin komunikasi, berkolaborasi, dan mengeksplorasi berbagai peluang yang bermakna.',
+
+    findMe: 'Temukan Saya',
+
+    findMeIntro: 'Silakan terhubung dengan saya untuk membahas peluang profesional, kolaborasi, maupun diskusi yang relevan.',
+
+    findMeLabel: 'TERHUBUNG DENGAN SAYA',
+
+    portfolioMore: 'Jelajahi GitHub Saya',
+    portfolioMoreUrl: '',
+
+    formName: 'Nama',
+    formEmail: 'Email',
+    formMessage: 'Pesan',
+    formSubmit: 'Kirim Pesan',
+
+    namePlaceholder: 'Masukkan nama Anda',
+    emailPlaceholder: 'Masukkan email Anda',
+    messagePlaceholder: 'Tuliskan pesan Anda di sini...',
+
+    footerNav: ['Beranda', 'Tentang Saya', 'Portofolio', 'Kontak'],
+
+    backToTop: 'Kembali ke Atas',
+  },
+
+  // Kompatibilitas dengan hero.js (dipakai jika hero.roles kosong)
+  roles: ['Analisis Bisnis & Proses', 'Pengembangan Sistem Informasi', 'Pengelolaan Data', 'Perancangan UI/UX'],
+
+  // ========================================================
+  // KARTU PROFIL
+  // Taruh gambar kartu di assets/images/lanyard.png.
+  // Jika file belum ada, kartu cadangan otomatis ditampilkan.
+  // ========================================================
+  card: {
+    image: 'assets/images/lanyard.png',
+  },
+
+  // ========================================================
+  // TENTANG SAYA
+  // ========================================================
+  about: {
+    lead: 'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Memiliki kompetensi dalam analisis proses bisnis, perancangan UI/UX, pengembangan sistem informasi berbasis web, serta pengelolaan data dan dokumentasi. Memahami proses identifikasi permasalahan, analisis kebutuhan pengguna, perancangan solusi digital, hingga pengujian dan evaluasi sistem. Pengalaman praktik mencakup pengembangan aplikasi manajemen operasional Kartama Carwash dengan Laravel 10 dan MySQL selama magang, serta administrasi dan verifikasi data lapangan. Didukung kemampuan berpikir analitis, problem solving, komunikasi, dan kolaborasi, serta karakter adaptif, teliti, dan bertanggung jawab.',
+    pillars: [
+      {
+        title: 'Analisis Bisnis & Proses',
+
+        description:
+          'Terbiasa mengidentifikasi permasalahan, menganalisis proses kerja dan kebutuhan pengguna, serta menyusun dokumentasi seperti User Needs Analysis, SWOT, dan analisis pemangku kepentingan sebagai dasar perancangan solusi.',
+      },
+
+      {
+        title: 'Sistem Informasi & UI/UX',
+
+        description: 'Mampu menyusun User Flow, Wireframe, High-Fidelity UI, Design System, dan Interactive Prototype menggunakan Figma, serta mengembangkan aplikasi web dengan PHP, Laravel, dan MySQL, lengkap dengan pengujian Black Box.',
+      },
+
+      {
+        title: 'Pengelolaan Data & Dokumentasi',
+
+        description: 'Berpengalaman dalam administrasi, verifikasi, dan pengarsipan data, serta penyusunan dokumentasi dan rekapitulasi untuk mendukung laporan dan efektivitas proses organisasi.',
+      },
+    ],
+  },
+
+  // ========================================================
+  // MEDIA SOSIAL
+  // Tambahkan URL profil yang sebenarnya jika sudah tersedia.
+  // ========================================================
+  socials: [
+    // {
+    //   label: 'LinkedIn',
+    //   icon: 'i-linkedin',
+    //   url: 'https://www.linkedin.com/in/profil-anda'
+    // },
+    // {
+    //   label: 'GitHub',
+    //   icon: 'i-github',
+    //   url: 'https://github.com/username-anda'
+    // }
+  ],
+
+  email: 'ridhofrliando77@gmail.com',
+
+  contact: {
+    endpoint: '',
+    subject: 'Pesan dari Portofolio Ridho Arya Farliando',
+  },
+
+  // ========================================================
+  // PENDIDIKAN
+  // Format subtitle: 'Program | Rincian 1 | Rincian 2'
+  // ========================================================
+  education: [
+    {
+      title: 'Universitas Muhammadiyah Riau',
+
+      subtitle: 'S1 Sistem Informasi (IPK 3,84/4,00) | Skripsi: Analisis User Experience Fitur Checkout pada Aplikasi Alfagift Menggunakan Google HEART Framework dengan Pendekatan Goals-Signals-Metrics',
+
+      period: '2022 – 2026',
+      logo: 'assets/logos/umri.png',
+    },
+
+    {
+      title: 'SMKN 2 Penerbangan Bukit Batu Pekanbaru',
+
+      subtitle: 'Airframe Powerplant | Nilai: 83,64',
+
+      period: '2019 – 2022',
+      logo: 'assets/logos/LOGO SEKOLAH.png',
+    },
+  ],
+
+  // ========================================================
+  // ORGANISASI & KEPANITIAAN
+  // ========================================================
+  organizational: [
+    {
+      title: 'Himpunan Mahasiswa Sistem Informasi (HIMA SI)',
+
+      subtitle:
+        'Staf Departemen Komunikasi dan Informasi (KOMINFO) | Membuat dan menyebarkan lebih dari 15 konten informasi di Instagram dan TikTok, mendukung dokumentasi lebih dari 10 program kerja, berkoordinasi dengan 5 departemen lain, serta mendesain PDL HIMA SI Kabinet Dharma Karsa untuk lebih dari 80 anggota.',
+
+      period: '2024 – 2025',
+      logo: 'assets/logos/himasi.png',
+    },
+
+    {
+      title: 'Himpunan Mahasiswa Sistem Informasi (HIMA SI)',
+
+      subtitle: 'Staf Divisi Minat dan Bakat | Mendukung lebih dari 5 program kerja dengan peserta lebih dari 70 orang, menyalurkan aspirasi mahasiswa, serta membantu koordinasi teknis dan persiapan kegiatan divisi.',
+
+      period: '2023 – 2024',
+      logo: 'assets/logos/himasi.png',
+    },
+
+    {
+      title: 'Kepanitiaan Kegiatan Kampus dan Organisasi',
+
+      subtitle: 'Panitia dalam 7 kegiatan | KKSI VII (2025/2026), RADIUS, LDO, PO, dan PKKMB (2024/2025), PKKMB dan KKSI VI (2023/2024)',
+
+      period: '2023 – 2026',
+      logo: 'assets/logos/himasi.png',
+    },
+  ],
+
+  // ========================================================
+  // PENGALAMAN KERJA
+  // ========================================================
+  experience: [
+    {
+      title: 'PT Global Jet Express (J&T Express Indonesia) — Pekanbaru',
+
+      subtitle: 'Freelance Processing | Menyortir lebih dari 2.000 paket ke lebih dari 50 wilayah atau rute tujuan, dan mengelompokkan paket sesuai tujuan distribusi untuk menjaga kelancaran operasional gudang.',
+
+      period: 'Maret 2026',
+      logo: 'assets/logos/jnt.png',
+    },
+
+    {
+      title: 'Kartama Carwash — Pekanbaru',
+
+      subtitle:
+        'Magang — Website Operasional Pencatatan Transaksi & Tracking | Menganalisis kebutuhan 4 user role dan membangun aplikasi dengan Laravel 10, PHP, dan MySQL (11 tabel), lengkap dengan RBAC, struk digital, tracking status, dan notifikasi WhatsApp.',
+
+      period: 'Mei 2025 – Januari 2026',
+      logo: 'assets/logos/kartama.jpeg',
+    },
+
+    {
+      title: 'Perum Bulog Kantor Wilayah Riau & Kepri',
+
+      subtitle:
+        'Petugas Administrasi Lapangan Bantuan Pangan | Memverifikasi, menyusun, dan mengarsipkan lebih dari 300 data penerima bantuan pangan di Kelurahan Agrowisata, Rumbai Barat, serta menyusun dokumentasi dan rekapitulasi penyaluran.',
+
+      period: 'November 2025 – Desember 2025',
+      logo: 'assets/logos/bulog.png',
+    },
+  ],
+
+  // ========================================================
+  // PORTOFOLIO
+  // ========================================================
+  portfolio: [
+    // ------------------------------------------------------
+    // 1. PROYEK
+    // ------------------------------------------------------
+    {
+      id: 'projects',
+      label: 'Proyek',
+      icon: 'i-code',
+      items: [
+        {
+          title: 'Kartama Carwash — Website Operasional Pencatatan Transaksi & Tracking',
+          description: 'Aplikasi manajemen operasional berbasis web yang dirancang untuk mendukung pencatatan transaksi, tracking pengerjaan kendaraan, dan pengelolaan laporan pada Kartama Carwash.',
+          summary: 'Merancang dan mengembangkan aplikasi berbasis web untuk mendukung pengelolaan transaksi, pemantauan proses pencucian kendaraan, serta otomatisasi laporan operasional pada Kartama Carwash.',
+          features: [
+            'Menganalisis 3 permasalahan pencatatan transaksi manual dan mengidentifikasi kebutuhan 4 user role, yaitu Owner, Kasir, Karyawan, dan Pelanggan.',
+            'Menyusun dokumentasi perancangan sistem yang mencakup User Flow, Use Case Diagram, Activity Diagram, Sequence Diagram, Class Diagram, dan Information Architecture.',
+            'Merancang lebih dari 30 wireframe dan lebih dari 30 desain antarmuka High-Fidelity UI sebagai dasar pengembangan aplikasi.',
+            'Mengembangkan aplikasi menggunakan Laravel 10, PHP, dan MySQL dengan struktur 11 tabel dalam satu database.',
+            'Mengimplementasikan Role-Based Access Control (RBAC) untuk mengatur hak akses berdasarkan 4 user role.',
+            'Mengembangkan manajemen transaksi terintegrasi yang mencakup pencatatan transaksi, penerbitan struk digital, tracking status pengerjaan secara real-time, laporan penjualan, dan perhitungan upah karyawan.',
+            'Mengintegrasikan notifikasi WhatsApp untuk menyampaikan pembaruan status pengerjaan pencucian mobil kepada pelanggan.',
+            'Melakukan Black Box Testing terhadap lebih dari 14 skenario pengujian guna memastikan fungsionalitas aplikasi berjalan sesuai kebutuhan.',
+          ],
+
+          image: 'assets/projects/ktm.png',
+
+          images: ['assets/projects/ktm1.png', 'assets/projects/ktm2.png', 'assets/projects/ktm3.png'],
+
+          imageAlt: 'Tampilan aplikasi manajemen operasional Kartama Carwash',
+
+          tags: [
+            'Laravel 10',
+            'PHP',
+            'MySQL',
+            'Software Engineering',
+            'Analisis Kebutuhan',
+            'UML',
+            'Information Architecture',
+            'User Flow',
+            'Wireframing',
+            'High-Fidelity UI',
+            'Role-Based Access Control',
+            'Integrasi WhatsApp',
+            'Black Box Testing',
+          ],
+
+          demo: '',
+          repo: '',
+        },
+
+        //RUANG ILMU
+        {
+          title: 'Ruang Ilmu — Online Learning Platform UI/UX Design',
+
+          description: 'Aplikasi mobile kursus online untuk memudahkan pengguna menemukan kursus, memantau progres, dan melanjutkan materi terakhir.',
+
+          summary:
+            'Ruang Ilmu dirancang dengan konsep pengalaman belajar yang berfokus pada kemudahan navigasi, keberlanjutan proses belajar, dan penyajian informasi kursus yang jelas. Proyek ini mencakup riset pengguna, perancangan alur dan struktur informasi, wireframing, design system, high-fidelity design, hingga prototype interaktif.',
+
+          features: [
+            'Riset & User Persona: Mengidentifikasi kebutuhan pengguna melalui observasi terhadap permasalahan navigasi, pelacakan progres, dan transparansi informasi kursus. Temuan dirangkum dalam persona “Ahmad”, mahasiswa Sistem Informasi berusia 22 tahun, yang membutuhkan akses cepat ke kursus dan pelacakan materi terakhir.',
+
+            'User Flow & Information Architecture: Menyusun user flow untuk proses Login/Registrasi, pendaftaran kursus, dan pembelajaran. Mengembangkan Sitemap untuk mengatur struktur halaman mulai dari Beranda, Katalog Kursus, Detail Kursus, hingga Kelas Saya.',
+
+            'Wireframe & Design System: Membuat wireframe menggunakan Whimsical, kemudian menyusun design system dengan gaya Clean Modern Flat Design dan Soft Card Elevation. Menggunakan font Inter, warna utama Sage/Olive Green (#606E59), aksen Light Mint Green (#E5FFD7), serta Soft Violet (#C486C1). Komponen kartu menggunakan radius 12 px dan ikon bergaya line art.',
+
+            'High-Fidelity & Prototype: Mengembangkan desain high-fidelity dan prototype interaktif menggunakan Figma. Mencakup halaman Login, Beranda, Katalog Kursus, Detail Kursus, Kelas Saya, dan Profil, dengan navigasi bawah empat menu: Beranda, Kursus, Kelas Saya, dan Profil.',
+
+            'UAT & Iterasi Desain: Melakukan User Acceptance Testing terhadap 5 skenario, yaitu Login & Registrasi, Dashboard, Halaman Kursus, Detail Kelas, dan Kelas Saya. Seluruh skenario memperoleh hasil Sukses. Melakukan iterasi dengan mengubah tombol “Lanjut Belajar” menjadi “Lihat Jadwal Kelas” serta menambahkan halaman Jadwal Kelas.',
+          ],
+
+          image: 'assets/projects/ruangilmu.png',
+
+          images: [
+            'assets/projects/designsystem.png',
+            'assets/projects/sitemap.png',
+            'assets/projects/userflow.png',
+            'assets/projects/ruangilmu1.png',
+            'assets/projects/ruangilmu2.png',
+            'assets/projects/ruangilmu3.png',
+            'assets/projects/ruangilmu4.png',
+            'assets/projects/ruangilmu6.png',
+          ],
+
+          imageAlt: 'Perancangan UI/UX aplikasi kursus online Ruang Ilmu',
+
+          tags: ['UI/UX Design', 'User Research', 'User Persona', 'User Flow', 'Information Architecture', 'Sitemap', 'Wireframing', 'Design System', 'High-Fidelity UI', 'Figma', 'Whimsical', 'Interactive Prototyping', 'UAT'],
+
+          demo: 'https://www.figma.com/proto/sJz0UhOdz0DujzmJfG38JQ/Untitled?node-id=32-62&p=f&t=A8SNFrNO6GptmjQR-1&scaling=scale-down&content-scaling=responsive&page-id=1%3A25&starting-point-node-id=1%3A28',
+
+          repo: '',
+        },
+
+        // ---- SKRIPSI ----
+        {
+          title: 'Analisis User Experience Fitur Checkout Aplikasi Alfagift — Google HEART Framework',
+
+          description: 'Penelitian evaluasi User Experience pada fitur checkout aplikasi Alfagift menggunakan Google HEART Framework dengan pendekatan Goals-Signals-Metrics (GSM).',
+
+          summary:
+            'Melakukan penelitian kuantitatif deskriptif untuk mengevaluasi pengalaman pengguna pada keseluruhan alur checkout aplikasi Alfagift, mulai dari keranjang belanja, penawaran promo, pengaturan pesanan, hingga pembayaran. Penelitian menggunakan lima dimensi Google HEART Framework untuk mengukur persepsi dan pengalaman pengguna serta mengidentifikasi aspek yang perlu ditingkatkan.',
+
+          features: [
+            'Mengidentifikasi dan mengevaluasi pengalaman pengguna pada keseluruhan alur checkout Alfagift, mencakup 5 tahapan utama, yaitu keranjang belanja, penawaran promo, pengaturan pesanan, pembayaran, dan penyelesaian transaksi.',
+
+            'Mengembangkan model evaluasi berdasarkan 5 dimensi Google HEART Framework, yaitu Happiness, Engagement, Adoption, Retention, dan Task Success, menggunakan pendekatan Goals-Signals-Metrics (GSM) untuk merumuskan tujuan, indikator keberhasilan, dan metrik pengukuran.',
+
+            'Menentukan kebutuhan sampel menggunakan rumus Lemeshow dengan hasil perhitungan 96,04 responden yang kemudian dibulatkan menjadi 100 responden. Pengambilan sampel menggunakan teknik Purposive Sampling dengan kriteria mahasiswa aktif Universitas Muhammadiyah Riau yang pernah melakukan transaksi melalui Alfagift.',
+
+            'Menyusun instrumen penelitian menggunakan kuesioner skala Likert 4 poin dan melakukan Pilot Test terhadap 30 responden untuk menguji kelayakan instrumen sebelum pengumpulan data utama.',
+
+            'Melakukan pengujian kualitas instrumen menggunakan Pearson Product Moment untuk uji validitas dan Cronbach’s Alpha untuk uji reliabilitas guna memastikan instrumen penelitian memenuhi persyaratan pengukuran.',
+
+            'Mengolah data menggunakan analisis kuantitatif deskriptif dengan menghitung persentase capaian berdasarkan perbandingan skor aktual dan skor ideal. Hasil pengukuran diinterpretasikan menggunakan garis kontinum dengan 4 kategori penilaian.',
+
+            'Menerapkan pendekatan Goals-Signals-Metrics dengan menetapkan target capaian sebesar 70% pada setiap dimensi HEART. Hasil pengukuran menunjukkan Happiness 82,25%, Engagement 83,25%, Adoption 83,42%, Retention 76,17%, dan Task Success 81,25%.',
+
+            'Memperoleh hasil evaluasi User Experience keseluruhan sebesar 81,32% dengan kategori Sangat Baik, melampaui target penelitian sebesar 70%. Adoption menjadi dimensi dengan capaian tertinggi, sedangkan Retention menjadi dimensi terendah.',
+
+            'Mengidentifikasi aspek yang perlu ditingkatkan, terutama kecenderungan pengguna menjadikan Alfagift sebagai pilihan utama untuk berbelanja serta kendala kesalahan atau gangguan sistem selama proses checkout. Hasil evaluasi digunakan sebagai dasar penyusunan rekomendasi perbaikan pengalaman pengguna.',
+          ],
+
+          images: ['assets/projects/skripsi1.png', 'assets/projects/skripsi2.png', 'assets/projects/skripsi3.png', 'assets/projects/skripsi4.png'],
+
+          imageAlt: 'Penelitian evaluasi User Experience fitur checkout aplikasi Alfagift menggunakan Google HEART Framework',
+
+          tags: [
+            'Quantitative Research',
+            'User Experience',
+            'Google HEART Framework',
+            'Goals-Signals-Metrics',
+            'User Research',
+            'Questionnaire Design',
+            'Likert Scale',
+            'Purposive Sampling',
+            'Lemeshow',
+            'Pilot Test',
+            'Pearson Product Moment',
+            'Cronbach’s Alpha',
+            'Descriptive Analysis',
+          ],
+
+          demo: '',
+
+          repo: '',
+        },
+      ],
+    },
+
+    // ------------------------------------------------------
+    // 2. SERTIFIKASI
+    // ------------------------------------------------------
+    {
+      id: 'certificates',
+      label: 'Sertifikasi',
+      icon: 'i-award',
+
+      items: [
+        {
+          title: 'BNSP — Pengembang Web Pratama (Junior Web Developer)',
+
+          description: 'Mengikuti uji kompetensi BNSP skema Junior Web Developer melalui praktik pengembangan aplikasi berbasis web.',
+
+          summary:
+            'Mengembangkan aplikasi berbasis web melalui penerapan antarmuka, logika pemrograman terstruktur, serta pengorganisasian kode dan sumber daya. Proses pengembangan juga mencakup penggunaan library dan komponen yang tersedia dengan memperhatikan guidelines serta best practices dalam penulisan kode.',
+
+          image: 'assets/certificates/Sertifikat_JWD.JPEG',
+
+          imageAlt: 'Sertifikat kompetensi Junior Web Developer BNSP',
+
+          tags: ['BNSP', 'Junior Web Developer', 'Pengembangan Web', 'Web Development', '2026'],
+
+          demo: '',
+          repo: '',
+        },
+
+        {
+          title: 'BNSP — Desain Grafis dan Desain Komunikasi',
+
+          description: 'Mengikuti uji kompetensi BNSP skema UI/UX Design melalui perancangan aplikasi mobile kursus online “Ruang Ilmu”.',
+
+          summary:
+            'Merancang UI/UX aplikasi mobile kursus online “Ruang Ilmu” sebagai proyek uji kompetensi BNSP bidang Desain Grafis dan Desain Komunikasi dengan skema UI/UX Design. Perancangan menerapkan pendekatan user-centered design untuk menghasilkan antarmuka yang mendukung kemudahan navigasi, keberlanjutan proses belajar, dan transparansi informasi kursus, mulai dari riset pengguna hingga pengujian prototype.',
+
+          features: [
+            'Menyusun Project Brief dan Design Brief sebagai dasar penentuan tujuan, ruang lingkup, karakteristik pengguna, dan arah visual aplikasi.',
+            'Melakukan User Research untuk mengidentifikasi permasalahan dan kebutuhan pengguna terkait navigasi, informasi kursus, serta pelacakan progres belajar.',
+            'Menyusun User Persona berdasarkan hasil riset sebagai representasi karakteristik, tujuan, kebutuhan, dan kendala pengguna.',
+            'Merancang User Flow yang mencakup alur Login/Registrasi, Pendaftaran Kursus, dan Kelas Saya hingga penyelesaian pembelajaran.',
+            'Menyusun Information Architecture dan Sitemap untuk menentukan hierarki halaman serta struktur navigasi aplikasi.',
+            'Membuat Wireframe menggunakan Whimsical sebagai rancangan awal struktur dan tata letak antarmuka.',
+            'Mengembangkan Design System yang mencakup palet warna, tipografi Inter, ikon, komponen navigasi, dan elemen antarmuka.',
+            'Merancang High-Fidelity Design menggunakan Figma pada halaman Login, Beranda, Katalog Kursus, Detail Kursus, Kelas Saya, dan Profil Pengguna.',
+            'Membuat Interactive Prototype untuk menggambarkan interaksi dan perpindahan antarhalaman aplikasi.',
+            'Melakukan User Acceptance Testing (UAT) terhadap 5 skenario pengujian dengan seluruh skenario memperoleh hasil sukses.',
+            'Mengembangkan desain berdasarkan kebutuhan pengembangan, termasuk mengubah fitur Lanjut Belajar menjadi Lihat Jadwal Kelas dan menambahkan halaman Jadwal Kelas.',
+          ],
+
+          image: 'assets/certificates/Sertifikasi BNSP_UIUX.jpeg',
+
+          imageAlt: 'Sertifikat kompetensi BNSP bidang Desain Grafis dan Desain Komunikasi dengan skema UI/UX Design',
+
+          tags: [
+            'BNSP',
+            'Sertifikasi Kompetensi',
+            'UI/UX Design',
+            'Ruang Ilmu',
+            'User Research',
+            'User Persona',
+            'User Flow',
+            'Information Architecture',
+            'Sitemap',
+            'Wireframing',
+            'Design System',
+            'High-Fidelity Design',
+            'Figma',
+            'Interactive Prototyping',
+            'User Acceptance Testing',
+            '2026',
+          ],
+
+          demo: '',
+          repo: '',
+        },
+
+        {
+          title: 'Teknologi Informasi dan Komunikasi — MSIB Batch 7 Full Stack',
+
+          description: 'Program MSIB Batch 7 Learning X (PT Global Investment Institusi) pada bidang Full Stack.',
+
+          image: 'assets/certificates/Sertifikat_MSIB_Full Stack Web Development.jpg',
+
+          imageAlt: 'Sertifikat MSIB Batch 7 Learning X Full Stack',
+
+          tags: ['MSIB Batch 7', 'Learning X', 'Full Stack', '2024'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'TOEFL — UPT Bahasa Universitas Muhammadiyah Riau',
+
+          description: 'Sertifikat TOEFL yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
+
+          image: 'assets/certificates/toefl.PNG',
+
+          imageAlt: 'Sertifikat TOEFL',
+
+          tags: ['TOEFL', 'Bahasa Inggris', '2026'],
+
+          demo: '',
+          repo: '',
+        },
+
+        {
+          title: 'Microsoft Excel — Master Lookup Training',
+
+          description:
+            'Mengikuti pelatihan Microsoft Excel — Master Lookup Training yang berfokus pada penguasaan fungsi Lookup dalam pencarian, pencocokan, dan pengambilan data dari tabel referensi. Materi mencakup VLOOKUP, HLOOKUP, INDEX, MATCH, kombinasi INDEX + MATCH, dan XLOOKUP. Pemahaman setiap fungsi diperkuat melalui penyelesaian beberapa study case sebagai praktik penerapan rumus dalam pengolahan data spreadsheet.',
+
+          summary:
+            'Pelatihan Microsoft Excel yang berfokus pada penguasaan fungsi Lookup untuk menelusuri dan mengambil data dari tabel referensi. Pembelajaran mencakup fungsi VLOOKUP, HLOOKUP, INDEX, MATCH, INDEX + MATCH, dan XLOOKUP, disertai praktik penyelesaian study case.',
+
+          features: [
+            'Mempelajari fungsi VLOOKUP untuk mencari data pada tabel vertikal berdasarkan nilai tertentu dan mengambil informasi dari kolom yang ditentukan, termasuk penggunaan pencocokan tepat (exact match).',
+
+            'Mempelajari fungsi HLOOKUP untuk mencari data pada tabel horizontal dengan menentukan nilai pencarian, rentang tabel referensi, dan nomor baris hasil.',
+
+            'Memahami fungsi INDEX untuk mengambil nilai berdasarkan posisi dalam rentang data serta MATCH untuk menemukan posisi suatu nilai. Mengombinasikan INDEX + MATCH untuk melakukan pencarian data secara lebih fleksibel, termasuk pencarian ke kiri maupun ke kanan.',
+
+            'Mempelajari fungsi XLOOKUP sebagai metode pencarian data yang lebih fleksibel melalui pengaturan rentang pencarian, rentang hasil, nilai alternatif ketika data tidak ditemukan, jenis pencocokan, dan arah pencarian.',
+
+            'Menyelesaikan beberapa latihan dan study case menggunakan VLOOKUP, HLOOKUP, INDEX, MATCH, INDEX + MATCH, dan XLOOKUP untuk mempraktikkan pencarian, pencocokan, serta pengambilan informasi dari data spreadsheet.',
+
+            'Memahami sintaks, parameter, kelebihan, dan keterbatasan setiap fungsi Lookup, termasuk perbedaan pencarian vertikal dan horizontal serta fleksibilitas penggunaan INDEX + MATCH dan XLOOKUP.',
+          ],
+          image: 'assets/certificates/RIDHO ARYA.jpg',
+          imageAlt: 'Dokumentasi pelatihan Microsoft Excel — Master Lookup Training',
+
+          tags: ['Microsoft Excel', 'Data Management', 'Data Processing', 'VLOOKUP', 'HLOOKUP', 'INDEX', 'MATCH', 'INDEX + MATCH', 'XLOOKUP', 'Spreadsheet', 'Lookup Functions', 'Study Case', 'Data Retrieval', '2026'],
+
+          demo: '',
+          repo: '',
+        },
+
+        {
+          title: 'Teknologi Informasi dan Komunikasi — UI/UX Design and Development',
+
+          description: 'Program pembelajaran Learning X (PT Global Investment Institusi) pada bidang UI/UX Design and Development.',
+
+          image: 'assets/certificates/Sertifikat UIUX Learning X.jpg',
+
+          imageAlt: 'Sertifikat UI/UX Design and Development Learning X',
+
+          tags: ['Learning X', 'UI/UX Design', '2024'],
+
+          demo: '',
+          repo: '',
+        },
+
+        {
+          title: 'Teknologi Informasi dan Komunikasi — 3D Game Animation',
+
+          description: 'Program pembelajaran Learning X (PT Global Investment Institusi) pada bidang 3D Game Animation.',
+
+          image: 'assets/certificates/Sertifikat 3D Learning X.jpg',
+
+          imageAlt: 'Sertifikat 3D Game Animation Learning X',
+
+          tags: ['Learning X', '3D Game Animation', '2024'],
+
+          demo: '',
+          repo: '',
+        },
+      ],
+    },
+
+    // ------------------------------------------------------
+    // 3. Sertifikasi Kegiatan (Seminar, Workshop, dsb.)
+    // ------------------------------------------------------
+    {
+      id: 'activity-certificates',
+      label: 'Sertifikasi Kegiatan',
+      icon: 'i-calendar-check',
+
+      items: [
+        {
+          title: 'Panitia RADIUS - Ramadhan Asik di UMRI Bersama Sistem Informasi 2024/2025',
+
+          description:
+            'Berpartisipasi sebagai panitia dalam kegiatan Ramadhan Asik di UMRI Bersama Sistem Informasi periode 2024/2025. Keterlibatan menjadi bagian dari pengalaman organisasi dalam mendukung pelaksanaan kegiatan kemahasiswaan yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi selama bulan ramadhan. ',
+          image: 'assets/certificates/radius.png',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Kepanitiaan', 'Organizational Training', 'Kegiatan Ramadhan ', 'HIMA Sistem Informasi', '2023/2024'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'Peserta Latihan Dasar Organisasi (LDO) 2024/2025',
+
+          description:
+            'Berpartisipasi sebagai panitia dalam kegiatan Latihan Dasar Organisasi (LDO) yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi Universitas Muhammadiyah Riau pada 27 April 2024. Kegiatan ini bertujuan untuk membekali peserta dengan pemahaman dasar mengenai organisasi, kepemimpinan, dan kerja sama tim guna mendukung pengembangan karakter serta kemampuan berorganisasi mahasiswa',
+          image: 'assets/certificates/panitialdo24.JPEG',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Kepanitiaan', 'Organizational Development', 'Leadership', 'HIMAS Sistem Informasi', 'Teamwork'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'Panitia Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) 2024/2025',
+
+          description:
+            'Berperan sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Tahun Akademik 2024/2025. Bertanggung jawab mendukung pelaksanaan program orientasi mahasiswa baru, membantu koordinasi kegiatan, serta memastikan kelancaran penyampaian informasi terkait kehidupan akademik, lingkungan kampus, dan aktivitas kemahasiswaan guna mendukung proses adaptasi mahasiswa baru di lingkungan perguruan tinggi.',
+          image: 'assets/certificates/panitiapkkmb24.PNG',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2024/2025'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'Panitia Kemah Kaderisasi Sistem Informasi (KKSI) VII 2024/2025',
+
+          description:
+            'Berpartisipasi sebagai panitia dalam kegiatan Kemah Kaderisasi Sistem Informasi (KKSI) VII tahun 2025. Kegiatan ini merupakan bagian dari program kaderisasi Himpunan Mahasiswa Sistem Informasi yang berorientasi pada pengenalan organisasi, pembentukan karakter, serta pengembangan kebersamaan dan solidaritas antarmahasiswa Sistem Informasi.',
+          image: 'assets/certificates/panitiakksi24.JPEG',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2024/2025'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'Peserta Latihan Dasar Organisasi(LDO) 2023/2024',
+
+          description:
+            'Berpartisipasi sebagai peserta dalam kegiatan Latihan Dasar Organisasi (LDO) periode 2024/2023. Kegiatan ini merupakan bagian dari proses pembinaan mahasiswa untuk mengenal dasar-dasar organisasi, memahami nilai kerja sama, serta mengembangkan kesiapan dalam berorganisasi dan menjalankan tanggung jawab sebagai anggota organisasi kemahasiswaan.',
+
+          image: 'assets/certificates/pesertaldo23.png',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Kepanitiaan', 'Organizational Training', 'Pengembangan Organisasi', 'HIMAS Sistem Informasi', '2023/2024'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'Panitia Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) 2023/2024',
+
+          description:
+            'Berpartisipasi sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) periode 2023/2024. Keterlibatan ini memberikan pengalaman dalam kegiatan kemahasiswaan yang mendukung proses pengenalan lingkungan perguruan tinggi kepada mahasiswa baru.',
+          image: 'assets/certificates/panitiapkkmb23.PNG',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2023/2024'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'Panitia Kemah Kaderisasi Sistem Informasi (KKSI) VI 2023/2024',
+
+          description:
+            'Berpartisipasi sebagai panitia dalam kegiatan Kemah Kaderisasi Sistem Informasi (KKSI) VI periode 2023/2024. Kegiatan ini merupakan bagian dari program kaderisasi Himpunan Mahasiswa Sistem Informasi yang mendukung pengenalan organisasi, pembinaan anggota, serta penguatan kebersamaan dan solidaritas mahasiswa.',
+          image: 'assets/certificates/panitiakksi23.PNG',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2023/2024'],
+
+          demo: '',
+          repo: '',
+        },
+        {
+          title: 'Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) – Selat Guntung',
+
+          description:
+            'Mengikuti kegiatan Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) di Selat Guntung sebagai bagian dari pengalaman pengabdian kepada masyarakat. Kegiatan ini menjadi kesempatan untuk memperoleh pengalaman pembelajaran di luar lingkungan kampus melalui keterlibatan dalam program Kuliah Kerja Nyata bersama masyarakat.',
+          image: 'assets/certificates/KKN.PNG',
+
+          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          tags: ['Peserta KKN', 'KKN Muhammadiyah Aisyiyah', 'Pengabdian Masyarakat', 'Community Engagement'],
+
+          demo: '',
+          repo: '',
+        },
+      ],
+    },
+
+    // ------------------------------------------------------
+    // 3. PRESTASI & PUBLIKASI
+    // ------------------------------------------------------
+    {
+      id: 'achievements',
+      label: 'Prestasi',
+      icon: 'i-trophy',
+
+      items: [
+        {
+          title: 'Lulusan S1 Sistem Informasi — IPK 3,84/4,00',
+
+          description: 'Menyelesaikan pendidikan Sarjana pada Program Studi Sistem Informasi, Universitas Muhammadiyah Riau, dengan IPK 3,84 dari 4,00.',
+
+          image: '',
+
+          imageAlt: 'Pencapaian akademik IPK 3,84/4,00',
+
+          tags: ['Prestasi Akademik', 'Sistem Informasi', '2026'],
+
+          demo: '',
+          repo: '',
+        },
+
+        {
+          title: 'Publikasi Ilmiah — Kontributor UI/UX Design SIMBEKA',
+
+          description: 'Berkontribusi dalam proses analisis kebutuhan dan perancangan UI/UX Design Sistem Informasi Bimbingan Konseling (SIMBEKA) berbasis web pada SMK Muhammadiyah 3 Pekanbaru sebelum tahap implementasi sistem.',
+
+          summary:
+            'Terlibat dalam proses pengembangan SIMBEKA menggunakan metode Prototype, dengan kontribusi utama pada analisis kebutuhan pengguna, pemodelan proses bisnis, dan perancangan antarmuka UI/UX sebagai acuan pembangunan sistem informasi bimbingan konseling berbasis web.',
+
+          features: [
+            'Communication: Berpartisipasi dalam komunikasi dan penggalian kebutuhan bersama stakeholder melalui wawancara untuk memahami proses bisnis, permasalahan, serta kebutuhan pengguna sistem bimbingan konseling.',
+
+            'Quick Plan: Berkontribusi dalam mengidentifikasi dan menganalisis permasalahan serta kebutuhan sistem SIMBEKA, termasuk mengelompokkan kebutuhan berdasarkan hak akses dan peran pengguna.',
+
+            'Modelling Quick Design: Terlibat dalam pemodelan sistem menggunakan Unified Modeling Language (UML), meliputi Use Case Diagram, Activity Diagram, Sequence Diagram, dan Class Diagram sebagai dasar perancangan sistem.',
+
+            'UI/UX Design: Berkontribusi dalam menerjemahkan hasil analisis kebutuhan dan pemodelan sistem ke dalam rancangan antarmuka UI/UX SIMBEKA sebagai acuan visual dan interaksi pengguna sebelum sistem dikembangkan.',
+
+            'Construction of Prototype: Berpartisipasi dalam proses pengembangan prototype dengan mengacu pada hasil analisis kebutuhan dan rancangan sistem, serta berkolaborasi dalam proses transisi desain menuju implementasi berbasis Laravel, PHP, dan MySQL.',
+
+            'Deployment, Delivery and Feedback: Terlibat dalam proses evaluasi dan umpan balik terhadap prototype atau sistem untuk memastikan rancangan dan fungsionalitas yang dikembangkan sesuai dengan kebutuhan pengguna.',
+          ],
+
+          image: 'assets/documents/jurnal1.png',
+
+          imageAlt: 'Publikasi ilmiah mengenai perancangan dan pembangunan Sistem Informasi Bimbingan Konseling SIMBEKA',
+
+          tags: ['Publikasi Ilmiah', 'UI/UX Design', 'System Analysis', 'Prototyping', 'User Requirements', 'UML', 'Information System', 'SIMBEKA', '2024'],
+
+          demo: 'https://ejournal.sisfokomtek.org/index.php/jikom/article/view/2925/2092',
+
+          repo: '',
+        },
+     {
+  title: 'Publikasi Ilmiah — Penulis Keempat',
+
+  description: 'Berpartisipasi sebagai penulis keempat dalam publikasi ilmiah yang membahas peran Pendidikan Kewarganegaraan dalam pembentukan karakter individu yang bertanggung jawab, kritis, dan peduli terhadap lingkungan sosial.',
+
+  summary: 'Publikasi ini mengkaji pentingnya Pendidikan Kewarganegaraan sebagai sarana pembentukan karakter generasi muda berdasarkan nilai-nilai Pancasila. Pembahasan berfokus pada penguatan pemahaman nilai kebangsaan, kesadaran sosial, kemampuan berpikir kritis, komunikasi kolaboratif, serta pengambilan keputusan yang bertanggung jawab. Pendidikan Kewarganegaraan dipandang sebagai salah satu upaya membentuk individu yang tidak hanya memiliki kecerdasan intelektual, tetapi juga karakter yang kuat dan mampu memberikan kontribusi positif bagi masyarakat dan bangsa.',
+  
+       image: 'assets/documents/jurnal2.png',
+
+
+  imageAlt: 'Publikasi ilmiah mengenai Pendidikan Kewarganegaraan dan pembentukan karakter',
+
+  tags: [
+    'Publikasi Ilmiah',
+    'Penulis Keempat',
+    'Pendidikan Kewarganegaraan',
+    'Character Building',
+    'Pancasila',
+    'Social Responsibility',
+    '2024'
+  ],
+
+  demo: 'https://ifrelresearch.org/index.php/garuda-widyakarya/article/view/3951/4171',
+
+  repo: '',
+},
+      ],
+    },
+
+    // ------------------------------------------------------
+    // 4. KEAHLIAN & PERANGKAT
+    // ------------------------------------------------------
+    {
+      id: 'techstack',
+      label: 'Keahlian',
+      icon: 'i-chip',
+      display: 'tiles',
+
+      items: [
+        { title: 'PHP', description: 'Pemrograman Sisi Server' },
+        { title: 'Laravel 10', description: 'Framework Pengembangan Aplikasi Web' },
+        { title: 'HTML & CSS', description: 'Struktur dan Tampilan Halaman Web' },
+        { title: 'JavaScript', description: 'Pengembangan Interaktivitas Web' },
+        { title: 'Bootstrap', description: 'Framework Antarmuka Responsif' },
+        { title: 'Visual Studio Code', description: 'Lingkungan Pengembangan Kode' },
+        { title: 'MySQL', description: 'Pengelolaan Basis Data Relasional' },
+        { title: 'SQL Query', description: 'CRUD, JOIN, dan Pengolahan Data' },
+        { title: 'Database Design', description: 'Perancangan Basis Data' },
+        { title: 'System Analysis & Design', description: 'Analisis dan Perancangan Sistem' },
+        { title: 'Business Process Analysis', description: 'Analisis Proses Bisnis' },
+        { title: 'SWOT & Stakeholder Analysis', description: 'Analisis Strategi dan Pemangku Kepentingan' },
+        { title: 'UI/UX Design', description: 'Wireframe, Prototipe, dan Desain Antarmuka' },
+        { title: 'Black Box Testing', description: 'Pengujian Fungsionalitas Aplikasi' },
+        { title: 'SPSS', description: 'Analisis Data Statistik' },
+        { title: 'Microsoft Office', description: 'Word, Excel, dan PowerPoint' },
+        { title: 'Google Workspace', description: 'Docs dan Sheets' },
+      ],
+    },
+  ],
+
+  // ========================================================
+  // FOOTER
+  // ========================================================
+  footer: {
+    description: 'Terima kasih telah mengunjungi portofolio saya. Mari terhubung, berkolaborasi, dan menciptakan solusi yang bermakna bersama.',
+
+    copyright: 'Ridho Arya Farliando',
+
+    year: 'auto',
+  },
+};
