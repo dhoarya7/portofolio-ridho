@@ -163,6 +163,14 @@ window.SITE = {
     endpoint: '',
     subject: 'Pesan dari Portofolio Ridho Arya Farliando',
   },
+    cv: {
+    eyebrow: 'Digital Curriculum Vitae',
+    title: 'Get to Know Me Better',
+    description: 'Pindai QR Code atau klik tombol untuk melihat CV saya.',
+    buttonText: 'View My CV',
+    url: 'https://drive.google.com/file/d/1qskN1EPpIqqYciinC5EwJhhUVXrmmYEu/view?usp=sharing',
+    baseUrl: '', // isi domain asli setelah deploy, mis. 'https://namadomain.com'
+  },
 
   // ========================================================
   // PENDIDIKAN
@@ -484,23 +492,45 @@ window.SITE = {
         },
 
         {
-          title: 'Teknologi Informasi dan Komunikasi — MSIB Batch 7 Full Stack',
+          title: 'MSIB Batch 7 — Full Stack Web Development',
 
-          description: 'Program MSIB Batch 7 Learning X (PT Global Investment Institusi) pada bidang Full Stack.',
+          description: 'Mengikuti program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 di PT Global Investment Institusi (LearningX) dengan fokus pembelajaran Full Stack Web Development.',
+
+          summary:
+            'Mengikuti program pembelajaran intensif Full Stack Web Development yang mencakup pengembangan aplikasi web secara menyeluruh, mulai dari sisi front-end, back-end, hingga pengelolaan database. Mempelajari dan menerapkan HTML, CSS, JavaScript, Bootstrap, AJAX, Python Flask, dan MongoDB melalui latihan praktis serta proyek akhir berbasis studi kasus nyata. Program ini juga mengembangkan keterampilan nonteknis, seperti critical thinking, time management, dan leadership untuk mendukung proses pengembangan aplikasi secara kolaboratif dan berorientasi pada kebutuhan pengguna.',
+
+          features: [
+            'Front-End Development: Mempelajari dan menerapkan HTML, CSS, JavaScript, dan Bootstrap untuk membangun struktur, tampilan, serta interaksi antarmuka aplikasi web.',
+
+            'Back-End Development: Mengembangkan logika dan fungsionalitas aplikasi menggunakan Python Flask sebagai framework back-end.',
+
+            'Database Management: Mempelajari dan menerapkan MongoDB untuk pengelolaan, penyimpanan, dan pengolahan data aplikasi.',
+
+            'Asynchronous Web Interaction: Menggunakan AJAX untuk mendukung pertukaran data antara client dan server tanpa perlu memuat ulang seluruh halaman.',
+
+            'Final Project: Mengimplementasikan kompetensi Full Stack Web Development melalui proyek akhir berbasis studi kasus nyata dengan mempertimbangkan kebutuhan pengguna dan fungsionalitas aplikasi.',
+
+            'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk meningkatkan kemampuan pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
+          ],
 
           image: 'assets/certificates/Sertifikat_MSIB_Full Stack Web Development.jpg',
 
-          imageAlt: 'Sertifikat MSIB Batch 7 Learning X Full Stack',
+          imageAlt: 'Sertifikat penyelesaian program MSIB Batch 7 Full Stack Web Development LearningX',
 
-          tags: ['MSIB Batch 7', 'Learning X', 'Full Stack', '2024'],
+          tags: ['MSIB Batch 7', 'LearningX', 'Full Stack Web Development', 'HTML', 'CSS', 'JavaScript', 'Bootstrap', 'AJAX', 'Python Flask', 'MongoDB', 'Critical Thinking', 'Time Management', 'Leadership', '2024'],
 
           demo: '',
+
           repo: '',
         },
+
         {
           title: 'TOEFL — UPT Bahasa Universitas Muhammadiyah Riau',
 
           description: 'Sertifikat TOEFL yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
+            summary:
+            'Sertifikat hasil pengukuran kemampuan bahasa Inggris yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
+
 
           image: 'assets/certificates/toefl.PNG',
 
@@ -546,30 +576,99 @@ window.SITE = {
         {
           title: 'Teknologi Informasi dan Komunikasi — UI/UX Design and Development',
 
-          description: 'Program pembelajaran Learning X (PT Global Investment Institusi) pada bidang UI/UX Design and Development.',
+          description: 'Mengikuti pelatihan UI/UX Design and Development di LearningX (PT Global Investment Institusi) dengan fokus pada perancangan antarmuka dan pengalaman pengguna untuk produk digital.',
+
+          summary:
+            'Mengikuti program pembelajaran UI/UX Design and Development yang berfokus pada proses perancangan antarmuka dan pengalaman pengguna. Mempelajari penggunaan Figma untuk membuat desain UI/UX, menyusun wireframe sebagai kerangka awal aplikasi atau website, serta mengembangkan interactive prototype untuk menggambarkan alur navigasi dan interaksi pengguna. Pelatihan ini memperkuat pemahaman mengenai prinsip desain antarmuka, usability, dan perancangan produk digital yang intuitif serta berorientasi pada kebutuhan pengguna.',
+
+          features: [
+            'UI/UX Design Fundamentals: Mempelajari prinsip dasar User Interface (UI) dan User Experience (UX), termasuk perancangan antarmuka yang intuitif, konsisten, dan berorientasi pada kebutuhan pengguna.',
+
+            'Wireframing: Menyusun wireframe sebagai kerangka awal tampilan aplikasi atau website untuk menentukan struktur halaman, penempatan elemen, dan hierarki informasi sebelum memasuki tahap desain visual.',
+
+            'UI Design with Figma: Menerapkan Figma dalam proses perancangan antarmuka digital dengan memperhatikan tata letak, tipografi, warna, konsistensi komponen, dan hierarki visual.',
+
+            'Interactive Prototyping: Membuat interactive prototype untuk merepresentasikan alur navigasi, interaksi antarelemen, dan simulasi penggunaan produk digital sebelum tahap pengembangan.',
+
+            'User-Centered Design: Menerapkan pendekatan perancangan yang berorientasi pada kebutuhan pengguna dengan mempertimbangkan kemudahan penggunaan, kejelasan informasi, dan pengalaman interaksi.',
+          ],
 
           image: 'assets/certificates/Sertifikat UIUX Learning X.jpg',
 
-          imageAlt: 'Sertifikat UI/UX Design and Development Learning X',
+          imageAlt: 'Sertifikat pelatihan UI/UX Design and Development LearningX',
 
-          tags: ['Learning X', 'UI/UX Design', '2024'],
+          tags: ['LearningX', 'UI/UX Design', 'User-Centered Design', 'Wireframing', 'Figma', 'UI Design', 'Interactive Prototyping', 'Usability', '2024'],
 
           demo: '',
+
           repo: '',
         },
 
         {
           title: 'Teknologi Informasi dan Komunikasi — 3D Game Animation',
 
-          description: 'Program pembelajaran Learning X (PT Global Investment Institusi) pada bidang 3D Game Animation.',
+          description: 'Mengikuti pelatihan 3D Game Animation di LearningX (PT Global Investment Institusi) dengan fokus pada pengenalan dan penerapan teknik animasi 3D untuk pengembangan game.',
+
+          summary:
+            'Mengikuti program pembelajaran 3D Game Animation yang berfokus pada pengenalan teknik dasar animasi tiga dimensi untuk kebutuhan pengembangan game dan konten digital interaktif. Mempelajari proses pembuatan animasi objek 3D, pengembangan gerakan dan visual karakter maupun objek, serta memahami alur kerja animasi dalam menghasilkan elemen visual yang mendukung pengalaman interaktif.',
+
+          features: [
+            '3D Animation Fundamentals: Mempelajari konsep dasar animasi tiga dimensi, termasuk karakteristik objek 3D dan prinsip dasar pergerakan dalam lingkungan digital.',
+
+            '3D Object Animation: Mempelajari teknik pembuatan animasi pada objek tiga dimensi untuk menghasilkan gerakan yang sesuai dengan kebutuhan konten visual.',
+
+            'Character & Object Movement: Memahami proses pengembangan gerakan dan visual karakter maupun objek 3D untuk mendukung representasi aktivitas dalam game.',
+
+            'Animation Workflow: Mempelajari alur kerja animasi 3D, mulai dari pengenalan objek hingga proses pengembangan gerakan sebagai bagian dari produksi konten digital interaktif.',
+
+            'Game Animation Application: Memahami penerapan animasi 3D dalam pengembangan game untuk mendukung visualisasi, interaksi, dan pengalaman pengguna.',
+          ],
 
           image: 'assets/certificates/Sertifikat 3D Learning X.jpg',
 
-          imageAlt: 'Sertifikat 3D Game Animation Learning X',
+          imageAlt: 'Sertifikat pelatihan 3D Game Animation LearningX',
 
-          tags: ['Learning X', '3D Game Animation', '2024'],
+          tags: ['LearningX', '3D Game Animation', '3D Animation', '3D Object', 'Character Animation', 'Game Development', 'Digital Content', '2024'],
 
           demo: '',
+
+          repo: '',
+        },
+
+         {
+          title: 'Seminar Data Analysis — Data is The New OiL',
+
+          description: 'Mengikuti Seminar Data Analysis sebagai peserta dengan tema "Data is The New Oil" yang membahas prospek profesi Data Analyst serta peran analisis data dalam mengikuti perkembangan teknologi di era digital.',
+
+          summary:
+            'Berpartisipasi sebagai peserta dalam Seminar Data Analysis bertema "Data is The New Oil". Kegiatan ini mengangkat topik mengenai profesi Data Analyst sebagai salah satu bidang yang menjanjikan seiring dengan kemajuan teknologi. Keikutsertaan dalam seminar ini menjadi bagian dari upaya memperluas wawasan mengenai perkembangan dunia data dan relevansinya terhadap kebutuhan di era digital.',
+
+          features: [
+            'Wawasan Profesi Data Analyst: Mengikuti pembahasan mengenai prospek profesi Data Analyst sebagai bidang yang memiliki peluang di tengah perkembangan teknologi dan meningkatnya kebutuhan pemanfaatan data.',
+
+            'Perkembangan Teknologi dan Data : Memperluas wawasan mengenai pentingnya data dalam era digital melalui tema "Data is The New Oil" yang menyoroti nilai strategis data dalam perkembangan teknologi.',
+
+            'Pengembangan Wawasan : Memperoleh perspektif tambahan mengenai bidang analisis data dan peluang pengembangan kompetensi yang relevan dengan disiplin ilmu Sistem Informasi.',
+
+          ],
+
+          image: 'assets/certificates/dataanalis.png',
+
+          imageAlt: 'Sertifikat Peserta Data Analyst',
+
+           tags: [
+            'Seminar',
+            'Data Analysis',
+            'Data Analyst',
+            'Data is The New Oil',
+            'Technology Trends',
+            'Digital Era',
+            'Information Systems',
+            'Professional Development',
+            'Participant'
+          ],
+          demo: '',
+
           repo: '',
         },
       ],
@@ -581,7 +680,7 @@ window.SITE = {
     {
       id: 'activity-certificates',
       label: 'Sertifikasi Kegiatan',
-      icon: 'i-calendar-check',
+      icon: 'i-award',
 
       items: [
         {
@@ -589,12 +688,13 @@ window.SITE = {
 
           description:
             'Berpartisipasi sebagai panitia dalam kegiatan Ramadhan Asik di UMRI Bersama Sistem Informasi periode 2024/2025. Keterlibatan menjadi bagian dari pengalaman organisasi dalam mendukung pelaksanaan kegiatan kemahasiswaan yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi selama bulan ramadhan. ',
+
+          summary:
+            'Pengalaman kepanitiaan dalam kegiatan RADIUS menjadi bagian dari keterlibatan aktif dalam organisasi kemahasiswaan. Kegiatan ini memberikan pengalaman dalam mendukung penyelenggaraan program Himpunan Mahasiswa Sistem Informasi selama bulan Ramadan.',
+
           image: 'assets/certificates/radius.png',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Kepanitiaan', 'Organizational Training', 'Kegiatan Ramadhan ', 'HIMA Sistem Informasi', '2023/2024'],
-
           demo: '',
           repo: '',
         },
@@ -603,12 +703,13 @@ window.SITE = {
 
           description:
             'Berpartisipasi sebagai panitia dalam kegiatan Latihan Dasar Organisasi (LDO) yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi Universitas Muhammadiyah Riau pada 27 April 2024. Kegiatan ini bertujuan untuk membekali peserta dengan pemahaman dasar mengenai organisasi, kepemimpinan, dan kerja sama tim guna mendukung pengembangan karakter serta kemampuan berorganisasi mahasiswa',
+
+          summary:
+            'Kegiatan Latihan Dasar Organisasi memberikan pembekalan mengenai dasar-dasar organisasi, kepemimpinan, dan kerja sama tim. Pengalaman ini mendukung pengembangan karakter serta pemahaman mengenai tanggung jawab dalam lingkungan organisasi kemahasiswaan.',
+
           image: 'assets/certificates/panitialdo24.JPEG',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Kepanitiaan', 'Organizational Development', 'Leadership', 'HIMAS Sistem Informasi', 'Teamwork'],
-
           demo: '',
           repo: '',
         },
@@ -617,12 +718,13 @@ window.SITE = {
 
           description:
             'Berperan sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Tahun Akademik 2024/2025. Bertanggung jawab mendukung pelaksanaan program orientasi mahasiswa baru, membantu koordinasi kegiatan, serta memastikan kelancaran penyampaian informasi terkait kehidupan akademik, lingkungan kampus, dan aktivitas kemahasiswaan guna mendukung proses adaptasi mahasiswa baru di lingkungan perguruan tinggi.',
+
+          summary:
+            'Pengalaman sebagai panitia PKKMB berfokus pada dukungan pelaksanaan orientasi mahasiswa baru. Kegiatan ini memberikan pengalaman dalam koordinasi kegiatan serta membantu mahasiswa baru mengenal kehidupan akademik, lingkungan kampus, dan aktivitas kemahasiswaan.',
+
           image: 'assets/certificates/panitiapkkmb24.PNG',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2024/2025'],
-
           demo: '',
           repo: '',
         },
@@ -631,12 +733,13 @@ window.SITE = {
 
           description:
             'Berpartisipasi sebagai panitia dalam kegiatan Kemah Kaderisasi Sistem Informasi (KKSI) VII tahun 2025. Kegiatan ini merupakan bagian dari program kaderisasi Himpunan Mahasiswa Sistem Informasi yang berorientasi pada pengenalan organisasi, pembentukan karakter, serta pengembangan kebersamaan dan solidaritas antarmahasiswa Sistem Informasi.',
+
+          summary:
+            'Keterlibatan dalam kegiatan KKSI VII menjadi pengalaman dalam mendukung program kaderisasi Himpunan Mahasiswa Sistem Informasi. Kegiatan ini berorientasi pada pengenalan organisasi, pembentukan karakter, serta penguatan kebersamaan dan solidaritas antarmahasiswa.',
+
           image: 'assets/certificates/panitiakksi24.JPEG',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2024/2025'],
-
           demo: '',
           repo: '',
         },
@@ -646,12 +749,12 @@ window.SITE = {
           description:
             'Berpartisipasi sebagai peserta dalam kegiatan Latihan Dasar Organisasi (LDO) periode 2024/2023. Kegiatan ini merupakan bagian dari proses pembinaan mahasiswa untuk mengenal dasar-dasar organisasi, memahami nilai kerja sama, serta mengembangkan kesiapan dalam berorganisasi dan menjalankan tanggung jawab sebagai anggota organisasi kemahasiswaan.',
 
+          summary:
+            'Keikutsertaan dalam Latihan Dasar Organisasi memberikan pengalaman pembelajaran mengenai dasar-dasar organisasi, kerja sama, dan tanggung jawab. Kegiatan ini menjadi bagian dari proses pengembangan diri dan kesiapan untuk berpartisipasi dalam organisasi kemahasiswaan.',
+
           image: 'assets/certificates/pesertaldo23.png',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Kepanitiaan', 'Organizational Training', 'Pengembangan Organisasi', 'HIMAS Sistem Informasi', '2023/2024'],
-
           demo: '',
           repo: '',
         },
@@ -660,12 +763,13 @@ window.SITE = {
 
           description:
             'Berpartisipasi sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) periode 2023/2024. Keterlibatan ini memberikan pengalaman dalam kegiatan kemahasiswaan yang mendukung proses pengenalan lingkungan perguruan tinggi kepada mahasiswa baru.',
+
+          summary:
+            'Pengalaman sebagai panitia PKKMB menjadi bagian dari keterlibatan dalam kegiatan kemahasiswaan. Kegiatan ini mendukung proses pengenalan lingkungan perguruan tinggi serta membantu mahasiswa baru beradaptasi dengan kehidupan kampus.',
+
           image: 'assets/certificates/panitiapkkmb23.PNG',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2023/2024'],
-
           demo: '',
           repo: '',
         },
@@ -674,12 +778,13 @@ window.SITE = {
 
           description:
             'Berpartisipasi sebagai panitia dalam kegiatan Kemah Kaderisasi Sistem Informasi (KKSI) VI periode 2023/2024. Kegiatan ini merupakan bagian dari program kaderisasi Himpunan Mahasiswa Sistem Informasi yang mendukung pengenalan organisasi, pembinaan anggota, serta penguatan kebersamaan dan solidaritas mahasiswa.',
+
+          summary:
+            'Keterlibatan dalam KKSI VI memberikan pengalaman kepanitiaan dalam program kaderisasi Himpunan Mahasiswa Sistem Informasi. Kegiatan ini mendukung pengenalan organisasi, pembinaan anggota, serta penguatan kebersamaan dan solidaritas mahasiswa.',
+
           image: 'assets/certificates/panitiakksi23.PNG',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2023/2024'],
-
           demo: '',
           repo: '',
         },
@@ -688,12 +793,13 @@ window.SITE = {
 
           description:
             'Mengikuti kegiatan Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) di Selat Guntung sebagai bagian dari pengalaman pengabdian kepada masyarakat. Kegiatan ini menjadi kesempatan untuk memperoleh pengalaman pembelajaran di luar lingkungan kampus melalui keterlibatan dalam program Kuliah Kerja Nyata bersama masyarakat.',
+
+          summary:
+            'Kegiatan KKN MAs di Selat Guntung menjadi pengalaman pembelajaran langsung di tengah masyarakat. Melalui kegiatan ini, diperoleh pengalaman dalam pengabdian masyarakat, interaksi sosial, serta keterlibatan dalam program Kuliah Kerja Nyata.',
+
           image: 'assets/certificates/KKN.PNG',
-
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-
           tags: ['Peserta KKN', 'KKN Muhammadiyah Aisyiyah', 'Pengabdian Masyarakat', 'Community Engagement'],
-
           demo: '',
           repo: '',
         },
@@ -710,17 +816,35 @@ window.SITE = {
 
       items: [
         {
-          title: 'Lulusan S1 Sistem Informasi — IPK 3,84/4,00',
+          title: 'MSIB Batch 7 — Full Stack Web Development',
 
-          description: 'Menyelesaikan pendidikan Sarjana pada Program Studi Sistem Informasi, Universitas Muhammadiyah Riau, dengan IPK 3,84 dari 4,00.',
+          description: 'Mengikuti program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 di PT Global Investment Institusi (LearningX) dengan fokus pembelajaran Full Stack Web Development.',
 
-          image: '',
+          summary:
+            'Terpilih sebagai salah satu peserta dari Universitas Muhammadiyah Riau dalam program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 yang diselenggarakan oleh Kemendikbudristek, dengan mitra PT Global Investment Institusi (LearningX) pada bidang Full Stack Web Development. Program ini memberikan kesempatan untuk mengembangkan kompetensi di bidang teknologi informasi melalui pembelajaran intensif, praktik pengembangan aplikasi web, serta pengerjaan proyek berbasis studi kasus nyata selama satu semester.',
 
-          imageAlt: 'Pencapaian akademik IPK 3,84/4,00',
+          features: [
+            'Front-End Development: Mempelajari dan menerapkan HTML, CSS, JavaScript, dan Bootstrap untuk membangun struktur, tampilan, serta interaksi antarmuka aplikasi web.',
 
-          tags: ['Prestasi Akademik', 'Sistem Informasi', '2026'],
+            'Back-End Development: Mengembangkan logika dan fungsionalitas aplikasi menggunakan Python Flask sebagai framework back-end.',
+
+            'Database Management: Mempelajari dan menerapkan MongoDB untuk pengelolaan, penyimpanan, dan pengolahan data aplikasi.',
+
+            'Asynchronous Web Interaction: Menggunakan AJAX untuk mendukung pertukaran data antara client dan server tanpa perlu memuat ulang seluruh halaman.',
+
+            'Final Project: Mengimplementasikan kompetensi Full Stack Web Development melalui proyek akhir berbasis studi kasus nyata dengan mempertimbangkan kebutuhan pengguna dan fungsionalitas aplikasi.',
+
+            'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk meningkatkan kemampuan pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
+          ],
+
+          image: 'assets/certificates/Sertifikat_MSIB_Full Stack Web Development.jpg',
+
+          imageAlt: 'Sertifikat penyelesaian program MSIB Batch 7 Full Stack Web Development LearningX',
+
+          tags: ['MSIB Batch 7', 'LearningX', 'Full Stack Web Development', 'HTML', 'CSS', 'JavaScript', 'Bootstrap', 'AJAX', 'Python Flask', 'MongoDB', 'Critical Thinking', 'Time Management', 'Leadership', '2024'],
 
           demo: '',
+
           repo: '',
         },
 
@@ -756,32 +880,25 @@ window.SITE = {
 
           repo: '',
         },
-     {
-  title: 'Publikasi Ilmiah — Penulis Keempat',
+        {
+          title: 'Publikasi Ilmiah — Penulis Keempat',
 
-  description: 'Berpartisipasi sebagai penulis keempat dalam publikasi ilmiah yang membahas peran Pendidikan Kewarganegaraan dalam pembentukan karakter individu yang bertanggung jawab, kritis, dan peduli terhadap lingkungan sosial.',
+          description:
+            'Berpartisipasi sebagai penulis keempat dalam publikasi ilmiah yang membahas peran Pendidikan Kewarganegaraan dalam pembentukan karakter individu yang bertanggung jawab, kritis, dan peduli terhadap lingkungan sosial.',
 
-  summary: 'Publikasi ini mengkaji pentingnya Pendidikan Kewarganegaraan sebagai sarana pembentukan karakter generasi muda berdasarkan nilai-nilai Pancasila. Pembahasan berfokus pada penguatan pemahaman nilai kebangsaan, kesadaran sosial, kemampuan berpikir kritis, komunikasi kolaboratif, serta pengambilan keputusan yang bertanggung jawab. Pendidikan Kewarganegaraan dipandang sebagai salah satu upaya membentuk individu yang tidak hanya memiliki kecerdasan intelektual, tetapi juga karakter yang kuat dan mampu memberikan kontribusi positif bagi masyarakat dan bangsa.',
-  
-       image: 'assets/documents/jurnal2.png',
+          summary:
+            'Publikasi ini mengkaji pentingnya Pendidikan Kewarganegaraan sebagai sarana pembentukan karakter generasi muda berdasarkan nilai-nilai Pancasila. Pembahasan berfokus pada penguatan pemahaman nilai kebangsaan, kesadaran sosial, kemampuan berpikir kritis, komunikasi kolaboratif, serta pengambilan keputusan yang bertanggung jawab. Pendidikan Kewarganegaraan dipandang sebagai salah satu upaya membentuk individu yang tidak hanya memiliki kecerdasan intelektual, tetapi juga karakter yang kuat dan mampu memberikan kontribusi positif bagi masyarakat dan bangsa.',
 
+          image: 'assets/documents/jurnal2.png',
 
-  imageAlt: 'Publikasi ilmiah mengenai Pendidikan Kewarganegaraan dan pembentukan karakter',
+          imageAlt: 'Publikasi ilmiah mengenai Pendidikan Kewarganegaraan dan pembentukan karakter',
 
-  tags: [
-    'Publikasi Ilmiah',
-    'Penulis Keempat',
-    'Pendidikan Kewarganegaraan',
-    'Character Building',
-    'Pancasila',
-    'Social Responsibility',
-    '2024'
-  ],
+          tags: ['Publikasi Ilmiah', 'Penulis Keempat', 'Pendidikan Kewarganegaraan', 'Character Building', 'Pancasila', 'Social Responsibility', '2024'],
 
-  demo: 'https://ifrelresearch.org/index.php/garuda-widyakarya/article/view/3951/4171',
+          demo: 'https://ifrelresearch.org/index.php/garuda-widyakarya/article/view/3951/4171',
 
-  repo: '',
-},
+          repo: '',
+        },
       ],
     },
 

@@ -83,26 +83,33 @@
   if (cols && !hasEdu && !hasOrg && !hasExp) cols.hidden = true;
 
   /* ---------- kartu statistik ---------- */
-  function count(id) {
-    var c = (SITE.portfolio || []).filter(function (x) {
-      return x.id === id;
-    })[0];
-    return c
-      ? (c.items || []).filter(function (i) {
-          return i && i.title;
-        }).length
-      : 0;
+  // count() menerima satu id kategori atau beberapa id (array), lalu menjumlahkan itemnya
+  function count(ids) {
+    var list = [].concat(ids);
+    return (SITE.portfolio || [])
+      .filter(function (x) {
+        return list.indexOf(x.id) !== -1;
+      })
+      .reduce(function (sum, c) {
+        return (
+          sum +
+          (c.items || []).filter(function (i) {
+            return i && i.title;
+          }).length
+        );
+      }, 0);
   }
+
   var defs = [
-    { id: 'projects', icon: 'i-code', label: 'Projects', cap: 'Karya yang dibuat' },
-    { id: 'certificates', icon: 'i-award', label: 'Certificates', cap: 'Skill yang divalidasi' },
-    { id: 'achievements', icon: 'i-trophy', label: 'Awards', cap: 'Pencapaian diraih' },
+    { ids: 'projects', icon: 'i-code', label: 'Projects', cap: 'Karya yang dibuat' },
+    { ids: ['certificates', 'activity-certificates'], icon: 'i-award', label: 'Certificates', cap: 'Keahlian & kegiatan tersertifikasi' },
+    { ids: 'achievements', icon: 'i-trophy', label: 'Awards', cap: 'Pencapaian diraih' },
   ];
   var ul = U.$('[data-jstats]');
   if (!ul) return;
 
   defs.forEach(function (d, i) {
-    var total = count(d.id);
+    var total = count(d.ids);
     var num = U.el('strong', { class: 'jstat__num', 'aria-hidden': 'true', text: '0' });
     var li = U.el('li', { class: 'jstat', 'data-reveal': '', style: '--d:' + i * 90 + 'ms' }, [
       U.el('div', { class: 'jstat__top' }, [U.el('span', { class: 'jstat__icon' }, [U.icon(d.icon)]), num]),

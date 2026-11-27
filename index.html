@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/polish.css">
+  <link rel="stylesheet" href="css/cv-card.css">
 </head>
 
 <body>
@@ -238,6 +239,28 @@
 
           <ul class="about__pillars" data-about-pillars></ul>
         </div>
+                <!-- <div class="about__grid">
+          ...
+        </div> -->
+
+        <!-- isi link CV -->
+
+        <!-- ============ COMPONENT: CV Card ============ -->
+              <aside class="cv-card" data-cv-card data-reveal aria-labelledby="cv-card-title">
+          <div class="cv-card__qr" data-cv-qr></div>
+          <div class="cv-card__body">
+            <p class="cv-card__eyebrow" data-cv-eyebrow>Digital Curriculum Vitae</p>
+            <h3 class="cv-card__title" id="cv-card-title" data-cv-title>Get to Know Me Better</h3>
+            <p class="cv-card__desc" data-cv-desc>Pindai QR Code atau klik tombol untuk melihat CV saya.</p>
+            <a class="cv-card__btn" data-cv-btn href="#" target="_blank" rel="noopener noreferrer">
+              <span data-cv-btn-text>View My CV</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-external" /></svg>
+              <span class="sr-only">(buka di tab baru)</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
       </div>
     </section>
 
@@ -415,7 +438,55 @@
   <script src="js/portfolio.js"></script>
   <script src="js/contact.js"></script>
   <script src="js/footer.js"></script>
+  <script src="js/vendor/qrcode.min.js"></script>
+  <script src="js/cv-card.js"></script>
   <script src="js/main.js"></script>
+    <script src="js/main.js"></script>
+
+  <!-- CV Card: QR Code dibuat otomatis dari data.js → cv -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var card = document.querySelector('[data-cv-card]');
+      if (!card) return;
+
+      var site = window.SITE || {};
+      var cfg = site.cv;
+      if (!cfg || !cfg.url) { card.remove(); return; }
+
+      var c = (site.meta && site.meta.colors) || {};
+      var vars = { '--cv-ink': c.text, '--cv-muted': c.muted, '--cv-accent': c.accent, '--cv-accent-light': c.accent2 };
+      Object.keys(vars).forEach(function (k) { if (vars[k]) card.style.setProperty(k, vars[k]); });
+
+      function setText(sel, val) {
+        var el = card.querySelector(sel);
+        if (el && val) el.textContent = val;
+      }
+      setText('[data-cv-eyebrow]', cfg.eyebrow);
+      setText('[data-cv-title]', cfg.title);
+      setText('[data-cv-desc]', cfg.description);
+      setText('[data-cv-btn-text]', cfg.buttonText);
+
+      var base = cfg.baseUrl ? cfg.baseUrl.replace(/\/?$/, '/') : window.location.href;
+      var full = new URL(cfg.url, base).href;
+      card.querySelector('[data-cv-btn]').href = full;
+
+      var box = card.querySelector('[data-cv-qr]');
+      if (box && window.QRCode) {
+        new QRCode(box, {
+          text: full, width: 112, height: 112,
+          colorDark: c.text || '#1B2A36', colorLight: '#ffffff',
+          correctLevel: QRCode.CorrectLevel.M
+        });
+        box.setAttribute('role', 'img');
+        box.setAttribute('aria-label', 'QR Code menuju CV ' + ((site.owner && site.owner.name) || ''));
+      } else if (box) {
+        box.hidden = true; // library gagal dimuat: tombol tetap berfungsi
+      }
+    })();
+  </script>
+</body>
 </body>
 
 </html>

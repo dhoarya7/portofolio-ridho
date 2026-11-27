@@ -1400,3 +1400,80 @@ html[data-motion='reduced'] .tabpanel.is-anim .empty {
     justify-content: center;
   }
 }
+
+/* ===== CV Card ===== */
+.cv-card {
+  --cv-ink: #1B2A36;
+  --cv-muted: #566574;
+  --cv-accent: #0F5C6E;
+  --cv-accent-light: #3A8CA0;
+
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 540px;
+  margin: 48px auto 0;
+  padding: 20px 24px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #ffffff 0%, #eef3f6 100%);
+  border: 1px solid color-mix(in srgb, var(--cv-accent) 22%, transparent);
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--cv-accent) 16%, transparent);
+}
+.cv-card__qr {
+  flex-shrink: 0;
+  padding: 12px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+.cv-card__qr img,
+.cv-card__qr canvas { display: block; width: 112px; height: 112px; }
+.cv-card__eyebrow {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cv-accent);
+}
+.cv-card__title {
+  margin: 0 0 8px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+  line-height: 1.2;
+  color: var(--cv-ink);
+}
+.cv-card__desc {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--cv-muted);
+}
+.cv-card__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(135deg, var(--cv-accent-light), var(--cv-accent));
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--cv-accent) 35%, transparent);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cv-card__btn .icon { width: 14px; height: 14px; }
+.cv-card__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px color-mix(in srgb, var(--cv-accent) 45%, transparent);
+}
+.cv-card__btn:focus-visible { outline: 3px solid var(--cv-accent-light); outline-offset: 3px; }
+
+@media (max-width: 520px) {
+  .cv-card { flex-direction: column; text-align: center; margin-top: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cv-card__btn { transition: none; }
+  .cv-card__btn:hover { transform: none; }
+}
