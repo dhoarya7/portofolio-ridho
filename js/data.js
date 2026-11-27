@@ -707,7 +707,7 @@ window.SITE = {
           summary:
             'Kegiatan Latihan Dasar Organisasi memberikan pembekalan mengenai dasar-dasar organisasi, kepemimpinan, dan kerja sama tim. Pengalaman ini mendukung pengembangan karakter serta pemahaman mengenai tanggung jawab dalam lingkungan organisasi kemahasiswaan.',
 
-          image: 'assets/certificates/panitialdo24.JPEG',
+          image: 'assets/certificates/panitialdo24.jpeg',
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
           tags: ['Kepanitiaan', 'Organizational Development', 'Leadership', 'HIMAS Sistem Informasi', 'Teamwork'],
           demo: '',
@@ -722,7 +722,7 @@ window.SITE = {
           summary:
             'Pengalaman sebagai panitia PKKMB berfokus pada dukungan pelaksanaan orientasi mahasiswa baru. Kegiatan ini memberikan pengalaman dalam koordinasi kegiatan serta membantu mahasiswa baru mengenal kehidupan akademik, lingkungan kampus, dan aktivitas kemahasiswaan.',
 
-          image: 'assets/certificates/panitiapkkmb24.PNG',
+          image: 'assets/certificates/panitiapkkmb24.png',
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
           tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2024/2025'],
           demo: '',
@@ -737,7 +737,7 @@ window.SITE = {
           summary:
             'Keterlibatan dalam kegiatan KKSI VII menjadi pengalaman dalam mendukung program kaderisasi Himpunan Mahasiswa Sistem Informasi. Kegiatan ini berorientasi pada pengenalan organisasi, pembentukan karakter, serta penguatan kebersamaan dan solidaritas antarmahasiswa.',
 
-          image: 'assets/certificates/panitiakksi24.JPEG',
+          image: 'assets/certificates/panitiakksi24.jpeg',
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
           tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2024/2025'],
           demo: '',
@@ -767,7 +767,7 @@ window.SITE = {
           summary:
             'Pengalaman sebagai panitia PKKMB menjadi bagian dari keterlibatan dalam kegiatan kemahasiswaan. Kegiatan ini mendukung proses pengenalan lingkungan perguruan tinggi serta membantu mahasiswa baru beradaptasi dengan kehidupan kampus.',
 
-          image: 'assets/certificates/panitiapkkmb23.PNG',
+          image: 'assets/certificates/panitiapkkmb23.png',
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
           tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2023/2024'],
           demo: '',
@@ -782,7 +782,7 @@ window.SITE = {
           summary:
             'Keterlibatan dalam KKSI VI memberikan pengalaman kepanitiaan dalam program kaderisasi Himpunan Mahasiswa Sistem Informasi. Kegiatan ini mendukung pengenalan organisasi, pembinaan anggota, serta penguatan kebersamaan dan solidaritas mahasiswa.',
 
-          image: 'assets/certificates/panitiakksi23.PNG',
+          image: 'assets/certificates/panitiakksi23.png',
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
           tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2023/2024'],
           demo: '',
