@@ -797,7 +797,7 @@ window.SITE = {
           summary:
             'Kegiatan KKN MAs di Selat Guntung menjadi pengalaman pembelajaran langsung di tengah masyarakat. Melalui kegiatan ini, diperoleh pengalaman dalam pengabdian masyarakat, interaksi sosial, serta keterlibatan dalam program Kuliah Kerja Nyata.',
 
-          image: 'assets/certificates/kkn.png',
+          image: 'assets/certificates/KKN.png',
           imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
           tags: ['Peserta KKN', 'KKN Muhammadiyah Aisyiyah', 'Pengabdian Masyarakat', 'Community Engagement'],
           demo: '',
