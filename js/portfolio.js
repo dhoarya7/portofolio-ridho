@@ -543,18 +543,23 @@
     );
   }
 
-  function tile(item, i) {
+  function tile(item, i, logos) {
     var kids = [];
+    var src = item.image || item.icon;
 
-    if (item.image) {
-      kids.push(
-        U.el('img', {
-          src: item.image,
-          alt: '',
-          loading: 'lazy',
-          decoding: 'async',
-        }),
-      );
+    if (src) {
+      var img = U.el('img', {
+        src: src,
+        alt: '',
+        loading: 'lazy',
+        decoding: 'async',
+      });
+
+      img.addEventListener('error', function () {
+        img.remove();
+      });
+
+      kids.push(img);
     }
 
     kids.push(
@@ -563,7 +568,7 @@
           class: 'tile__title',
           text: item.title,
         }),
-        item.description
+        !logos && item.description
           ? U.el('span', {
               class: 'tile__desc',
               text: item.description,
@@ -616,10 +621,20 @@
 
     if (!items.length) return empty(cat);
 
-    if (cat.display === 'tiles') {
-      return U.el('ul', { class: 'tiles' }, items.map(tile));
+    /* Kategori Keahlian: tampilkan dalam bentuk tiles */
+    if (cat.display === 'tiles' || cat.display === 'logos') {
+      var logos = cat.display === 'logos';
+
+      return U.el(
+        'ul',
+        { class: 'tiles' + (logos ? ' tiles--logos' : '') },
+        items.map(function (it, i) {
+          return tile(it, i, logos);
+        }),
+      );
     }
 
+    /* Kategori lainnya: tampilkan dalam bentuk kartu portofolio */
     return U.el(
       'div',
       { class: 'pgrid' },

@@ -22,7 +22,7 @@ window.SITE = {
     title: 'Ridho Arya Farliando | Portofolio Sistem Informasi',
 
     description:
-      'Portofolio Ridho Arya Farliando, lulusan S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Berfokus pada analisis proses bisnis, pengembangan sistem informasi berbasis web, pengelolaan data, dan perancangan UI/UX.',
+      'Portofolio Ridho Arya Farliando, lulusan S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Memiliki kompetensi dalam analisis kebutuhan dan proses bisnis, pengembangan sistem informasi berbasis web, pengelolaan data, serta perancangan UI/UX.',
 
     themeColor: '#F7F9FB',
 
@@ -45,12 +45,12 @@ window.SITE = {
   hero: {
     welcome: 'Halo, Saya Ridho Arya Farliando.',
 
-    headline: 'Information Systems Graduate | Web Application Development & Database',
+    headline: 'Information Systems | Web Development | UI/UX Design',
 
     description:
-      'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Terbiasa mengidentifikasi permasalahan, menganalisis kebutuhan pengguna, merancang solusi digital, hingga menguji dan mengevaluasi sistem, serta mengembangkan aplikasi web dengan PHP, Laravel, dan MySQL.',
+      'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Memiliki pengalaman dalam analisis kebutuhan pengguna, analisis dan perancangan sistem informasi, pengembangan aplikasi web menggunakan PHP, Laravel, dan MySQL, serta perancangan UI/UX menggunakan Figma.',
 
-    roles: ['Web Developer', 'Database Management', 'System Documentation', 'UI/UX Design'],
+    roles: ['Web Development', 'System Analysis', 'Business Process Analysis', 'UI/UX Design'],
 
     primaryButton: 'Jelajahi Proyek Saya',
     secondaryButton: 'Hubungi Saya',
@@ -76,11 +76,11 @@ window.SITE = {
     contactTitle: 'Mari Terhubung',
     contactPanelTitle: 'Hubungi Saya',
 
-    contactIntro: 'Memiliki proyek, peluang profesional, atau ide untuk didiskusikan? Saya terbuka untuk menjalin komunikasi, berkolaborasi, dan mengeksplorasi berbagai peluang yang bermakna.',
+    contactIntro: 'Memiliki proyek, peluang profesional, atau ide untuk didiskusikan? Saya terbuka untuk berkomunikasi, berkolaborasi, dan mengembangkan solusi bersama.',
 
     findMe: 'Temukan Saya',
 
-    findMeIntro: 'Silakan terhubung dengan saya untuk membahas peluang profesional, kolaborasi, maupun diskusi yang relevan.',
+    findMeIntro: 'Terhubung dengan saya untuk membahas peluang profesional, kolaborasi, maupun diskusi seputar teknologi dan pengembangan sistem informasi.',
 
     findMeLabel: 'TERHUBUNG DENGAN SAYA',
 
@@ -102,7 +102,7 @@ window.SITE = {
   },
 
   // Kompatibilitas dengan hero.js (dipakai jika hero.roles kosong)
-  roles: ['Analisis Bisnis & Proses', 'Pengembangan Sistem Informasi', 'Pengelolaan Data', 'Perancangan UI/UX'],
+  roles: ['Analisis Kebutuhan & Sistem', 'Pengembangan Sistem Informasi', 'Pengelolaan Data', 'Perancangan UI/UX'],
 
   // ========================================================
   // KARTU PROFIL
@@ -117,25 +117,27 @@ window.SITE = {
   // TENTANG SAYA
   // ========================================================
   about: {
-    lead: 'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Memiliki kompetensi dalam analisis proses bisnis, perancangan UI/UX, pengembangan sistem informasi berbasis web, serta pengelolaan data dan dokumentasi. Memahami proses identifikasi permasalahan, analisis kebutuhan pengguna, perancangan solusi digital, hingga pengujian dan evaluasi sistem. Pengalaman praktik mencakup pengembangan aplikasi manajemen operasional Kartama Carwash dengan Laravel 10 dan MySQL selama magang, serta administrasi dan verifikasi data lapangan. Didukung kemampuan berpikir analitis, problem solving, komunikasi, dan kolaborasi, serta karakter adaptif, teliti, dan bertanggung jawab.',
+    lead: 'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Memiliki kompetensi dalam analisis dan perancangan sistem informasi, pengembangan aplikasi web, pengelolaan data, serta desain UI/UX. Berpengalaman terlibat dalam pengembangan sistem, mulai dari identifikasi permasalahan, analisis kebutuhan pengguna, pemodelan proses, perancangan solusi, implementasi, hingga pengujian. Terbiasa menggunakan PHP, Laravel, MySQL, dan Figma dalam pengerjaan proyek. Memiliki kemampuan berpikir analitis, problem solving, komunikasi, dan kolaborasi, serta karakter adaptif, teliti, dan bertanggung jawab.',
+
     pillars: [
       {
-        title: 'Analisis Bisnis & Proses',
+        title: 'Web Development & System Development',
 
         description:
-          'Terbiasa mengidentifikasi permasalahan, menganalisis proses kerja dan kebutuhan pengguna, serta menyusun dokumentasi seperti User Needs Analysis, SWOT, dan analisis pemangku kepentingan sebagai dasar perancangan solusi.',
+          'Memiliki pengalaman mengembangkan aplikasi web menggunakan PHP, Laravel, dan MySQL. Memahami implementasi fitur, pengelolaan basis data, pengaturan hak akses pengguna, serta pengujian fungsional aplikasi menggunakan Black Box Testing.',
       },
 
       {
-        title: 'Sistem Informasi & UI/UX',
+        title: 'System Analysis & UI/UX Design',
 
-        description: 'Mampu menyusun User Flow, Wireframe, High-Fidelity UI, Design System, dan Interactive Prototype menggunakan Figma, serta mengembangkan aplikasi web dengan PHP, Laravel, dan MySQL, lengkap dengan pengujian Black Box.',
+        description:
+          'Mampu mengidentifikasi permasalahan, menganalisis kebutuhan pengguna, dan memodelkan sistem menggunakan UML. Memiliki pengalaman menyusun User Flow, Information Architecture, Wireframe, High-Fidelity UI, Design System, serta Interactive Prototype menggunakan Figma.',
       },
 
       {
-        title: 'Pengelolaan Data & Dokumentasi',
+        title: 'Data Management & Documentation',
 
-        description: 'Berpengalaman dalam administrasi, verifikasi, dan pengarsipan data, serta penyusunan dokumentasi dan rekapitulasi untuk mendukung laporan dan efektivitas proses organisasi.',
+        description: 'Memiliki pengalaman dalam administrasi, verifikasi, pengelolaan, dan pengarsipan data. Memahami penyusunan dokumentasi serta rekapitulasi informasi untuk mendukung kebutuhan operasional dan pelaporan.',
       },
     ],
   },
@@ -163,6 +165,7 @@ window.SITE = {
     endpoint: '',
     subject: 'Pesan dari Portofolio Ridho Arya Farliando',
   },
+
   cv: {
     eyebrow: 'Digital Curriculum Vitae',
     title: 'Get to Know Me Better',
@@ -180,7 +183,7 @@ window.SITE = {
     {
       title: 'Universitas Muhammadiyah Riau',
 
-      subtitle: 'S1 Sistem Informasi (IPK 3,84/4,00) | Skripsi: Analisis User Experience Fitur Checkout pada Aplikasi Alfagift Menggunakan Google HEART Framework dengan Pendekatan Goals-Signals-Metrics',
+      subtitle: 'S1 Sistem Informasi | IPK 3,84/4,00 | Skripsi: Analisis User Experience Fitur Checkout pada Aplikasi Alfagift Menggunakan Google HEART Framework dengan Pendekatan Goals-Signals-Metrics',
 
       period: '2022 – 2026',
       logo: 'assets/logos/umri.png',
@@ -204,7 +207,7 @@ window.SITE = {
       title: 'Himpunan Mahasiswa Sistem Informasi (HIMA SI)',
 
       subtitle:
-        'Staf Departemen Komunikasi dan Informasi (KOMINFO) | Membuat dan menyebarkan lebih dari 15 konten informasi di Instagram dan TikTok, mendukung dokumentasi lebih dari 10 program kerja, berkoordinasi dengan 5 departemen lain, serta mendesain PDL HIMA SI Kabinet Dharma Karsa untuk lebih dari 80 anggota.',
+        'Staf Departemen Komunikasi dan Informasi (KOMINFO) | Membuat dan menyebarkan lebih dari 15 konten informasi melalui Instagram dan TikTok, mendukung dokumentasi lebih dari 10 program kerja, berkoordinasi dengan 5 departemen lain, serta mendesain PDL HIMA SI Kabinet Dharma Karsa untuk lebih dari 80 anggota.',
 
       period: '2024 – 2025',
       logo: 'assets/logos/himasi.png',
@@ -213,7 +216,7 @@ window.SITE = {
     {
       title: 'Himpunan Mahasiswa Sistem Informasi (HIMA SI)',
 
-      subtitle: 'Staf Divisi Minat dan Bakat | Mendukung lebih dari 5 program kerja dengan peserta lebih dari 70 orang, menyalurkan aspirasi mahasiswa, serta membantu koordinasi teknis dan persiapan kegiatan divisi.',
+      subtitle: 'Staf Divisi Minat dan Bakat | Mendukung lebih dari 5 program kerja dengan jumlah peserta lebih dari 70 orang, menyalurkan aspirasi mahasiswa, serta membantu koordinasi teknis dan persiapan kegiatan divisi.',
 
       period: '2023 – 2024',
       logo: 'assets/logos/himasi.png',
@@ -222,7 +225,7 @@ window.SITE = {
     {
       title: 'Kepanitiaan Kegiatan Kampus dan Organisasi',
 
-      subtitle: 'Panitia dalam 7 kegiatan | KKSI VII (2025/2026), RADIUS, LDO, PO, dan PKKMB (2024/2025), PKKMB dan KKSI VI (2023/2024)',
+      subtitle: 'Panitia dalam 7 kegiatan | KKSI VII (2025/2026), RADIUS, LDO, PO, dan PKKMB (2024/2025), serta PKKMB dan KKSI VI (2023/2024).',
 
       period: '2023 – 2026',
       logo: 'assets/logos/himasi.png',
@@ -236,7 +239,8 @@ window.SITE = {
     {
       title: 'PT Global Jet Express (J&T Express Indonesia) — Pekanbaru',
 
-      subtitle: 'Freelance Processing | Menyortir lebih dari 2.000 paket ke lebih dari 50 wilayah atau rute tujuan, dan mengelompokkan paket sesuai tujuan distribusi untuk menjaga kelancaran operasional gudang.',
+      subtitle:
+        'Freelance Processing | Menangani penyortiran lebih dari 2.000 paket berdasarkan lebih dari 50 wilayah atau rute tujuan. Mengelompokkan paket sesuai tujuan distribusi untuk mendukung ketepatan proses penyortiran dan kelancaran operasional gudang.',
 
       period: 'Maret 2026',
       logo: 'assets/logos/jnt.png',
@@ -246,7 +250,7 @@ window.SITE = {
       title: 'Kartama Carwash — Pekanbaru',
 
       subtitle:
-        'Magang — Website Operasional Pencatatan Transaksi & Tracking | Menganalisis kebutuhan 4 user role dan membangun aplikasi dengan Laravel 10, PHP, dan MySQL (11 tabel), lengkap dengan RBAC, struk digital, tracking status, dan notifikasi WhatsApp.',
+        'Magang — Pengembangan Sistem Informasi Operasional | Menganalisis kebutuhan 4 peran pengguna dan mengembangkan aplikasi berbasis web menggunakan Laravel 10, PHP, dan MySQL dengan 11 tabel. Sistem mencakup pengaturan hak akses (RBAC), pencatatan transaksi, struk digital, pemantauan status pengerjaan, dan notifikasi WhatsApp.',
 
       period: 'Mei 2025 – Januari 2026',
       logo: 'assets/logos/kartama.jpeg',
@@ -256,7 +260,7 @@ window.SITE = {
       title: 'Perum Bulog Kantor Wilayah Riau & Kepri',
 
       subtitle:
-        'Petugas Administrasi Lapangan Bantuan Pangan | Memverifikasi, menyusun, dan mengarsipkan lebih dari 300 data penerima bantuan pangan di Kelurahan Agrowisata, Rumbai Barat, serta menyusun dokumentasi dan rekapitulasi penyaluran.',
+        'Petugas Administrasi Lapangan Bantuan Pangan | Memverifikasi, menyusun, dan mengarsipkan lebih dari 300 data penerima bantuan pangan di Kelurahan Agrowisata, Rumbai Barat. Mendukung dokumentasi dan rekapitulasi penyaluran serta berkoordinasi dengan staf kantor kecamatan.',
 
       period: 'November 2025 – Desember 2025',
       logo: 'assets/logos/bulog.png',
@@ -277,17 +281,28 @@ window.SITE = {
       items: [
         {
           title: 'Kartama Carwash - Website Operasional Pencatatan Transaksi & Tracking',
-          description: 'Aplikasi manajemen operasional berbasis web yang dirancang untuk mendukung pencatatan transaksi, tracking pengerjaan kendaraan, dan pengelolaan laporan pada Kartama Carwash.',
-          summary: 'Merancang dan mengembangkan aplikasi berbasis web untuk mendukung pengelolaan transaksi, pemantauan proses pencucian kendaraan, serta otomatisasi laporan operasional pada Kartama Carwash.',
+
+          description: 'Aplikasi manajemen operasional berbasis web untuk mendukung pencatatan transaksi, pemantauan pengerjaan kendaraan, dan pengelolaan laporan pada Kartama Carwash.',
+
+          summary:
+            'Merancang dan mengembangkan sistem informasi operasional berbasis web untuk membantu digitalisasi proses pencatatan transaksi, pemantauan status pengerjaan kendaraan, dan pengelolaan laporan. Proyek mencakup identifikasi permasalahan, analisis kebutuhan pengguna, pemodelan sistem, perancangan antarmuka, implementasi menggunakan Laravel 10 dan MySQL, hingga pengujian fungsional.',
+
           features: [
-            'Menganalisis 3 permasalahan pencatatan transaksi manual dan mengidentifikasi kebutuhan 4 user role, yaitu Owner, Kasir, Karyawan, dan Pelanggan.',
+            'Menganalisis 3 permasalahan pada proses pencatatan transaksi manual dan mengidentifikasi kebutuhan 4 peran pengguna, yaitu Owner, Kasir, Karyawan, dan Pelanggan.',
+
             'Menyusun dokumentasi perancangan sistem yang mencakup User Flow, Use Case Diagram, Activity Diagram, Sequence Diagram, Class Diagram, dan Information Architecture.',
-            'Merancang lebih dari 30 wireframe dan lebih dari 30 desain antarmuka High-Fidelity UI sebagai dasar pengembangan aplikasi.',
-            'Mengembangkan aplikasi menggunakan Laravel 10, PHP, dan MySQL dengan struktur 11 tabel dalam satu database.',
-            'Mengimplementasikan Role-Based Access Control (RBAC) untuk mengatur hak akses berdasarkan 4 user role.',
-            'Mengembangkan manajemen transaksi terintegrasi yang mencakup pencatatan transaksi, penerbitan struk digital, tracking status pengerjaan secara real-time, laporan penjualan, dan perhitungan upah karyawan.',
-            'Mengintegrasikan notifikasi WhatsApp untuk menyampaikan pembaruan status pengerjaan pencucian mobil kepada pelanggan.',
-            'Melakukan Black Box Testing terhadap lebih dari 14 skenario pengujian guna memastikan fungsionalitas aplikasi berjalan sesuai kebutuhan.',
+
+            'Merancang lebih dari 30 wireframe dan lebih dari 30 desain antarmuka High-Fidelity UI sebagai acuan pengembangan aplikasi.',
+
+            'Mengembangkan aplikasi menggunakan Laravel 10, PHP, dan MySQL dengan struktur 11 tabel dalam satu basis data.',
+
+            'Mengimplementasikan Role-Based Access Control (RBAC) untuk mengatur hak akses berdasarkan 4 peran pengguna.',
+
+            'Mengembangkan fitur pengelolaan transaksi yang mencakup pencatatan transaksi, penerbitan struk digital, pemantauan status pengerjaan, laporan penjualan, dan perhitungan upah karyawan.',
+
+            'Mengintegrasikan notifikasi WhatsApp untuk menyampaikan pembaruan status pengerjaan kendaraan kepada pelanggan.',
+
+            'Melakukan Black Box Testing terhadap lebih dari 14 skenario pengujian. Seluruh skenario yang diuji memperoleh hasil sesuai dengan yang diharapkan.',
           ],
 
           image: 'assets/projects/ktm.png',
@@ -315,25 +330,40 @@ window.SITE = {
           demo: '',
           repo: '',
         },
-        //simbeka
+
+        // ------------------------------------------------------
+        // SIMBEKA
+        // ------------------------------------------------------
         {
           title: 'SIMBEKA - Sistem Informasi Bimbingan Konseling Berbasis Web',
 
-          description: 'Sistem informasi berbasis web untuk mengelola layanan bimbingan konseling, rekam jejak siswa, dan penjadwalan konseling di SMK Muhammadiyah 3 Pekanbaru.',
+          description: 'Sistem informasi berbasis web untuk mendigitalisasi pengelolaan layanan bimbingan konseling, data konseling siswa, rekam jejak, dan penjadwalan konseling di SMK Muhammadiyah 3 Pekanbaru.',
 
           summary:
-            'Mengembangkan sistem informasi bimbingan konseling (SIMBEKA) untuk mendigitalisasi proses administrasi dan pengelolaan layanan BK. Sistem dirancang menggunakan model Prototype dengan pendekatan pemodelan UML, serta dikembangkan untuk memfasilitasi pengelolaan data konseling siswa, pemantauan rekam jejak, dan penjadwalan layanan konseling secara terintegrasi.',
+            'Terlibat dalam keseluruhan proses pengembangan Sistem Informasi Bimbingan Konseling (SIMBEKA) untuk membantu digitalisasi administrasi dan layanan Bimbingan Konseling di SMK Muhammadiyah 3 Pekanbaru. Kontribusi mencakup identifikasi permasalahan, komunikasi dengan stakeholder, analisis kebutuhan pengguna, pemodelan sistem menggunakan UML, perancangan antarmuka, pengembangan sistem berbasis web, serta pengujian fungsional. Pengembangan menggunakan model Prototype dengan PHP, Laravel, dan MySQL.',
 
           features: [
             'Mengidentifikasi permasalahan administrasi dan pengarsipan data bimbingan konseling yang sebelumnya dilakukan secara konvensional.',
-            'Menganalisis kebutuhan fungsional sistem berdasarkan kebutuhan pengguna pada Unit Bimbingan Konseling SMK Muhammadiyah 3 Pekanbaru.',
-            'Menerapkan model Prototype sebagai metode pengembangan sistem melalui tahapan komunikasi, perencanaan, pemodelan, konstruksi, dan evaluasi prototipe.',
-            'Menyusun perancangan sistem menggunakan Unified Modeling Language (UML) untuk menggambarkan proses dan interaksi antarpengguna.',
-            'Mengembangkan sistem informasi berbasis web menggunakan PHP, Laravel, dan MySQL.',
-            'Mengimplementasikan pengelolaan data konseling siswa untuk mendukung administrasi dan dokumentasi layanan BK.',
-            'Mengembangkan fitur pemantauan rekam jejak siswa untuk membantu Unit BK dalam melihat riwayat bimbingan dan konseling.',
-            'Mengimplementasikan penjadwalan konseling secara digital agar pelaksanaan layanan BK dapat lebih terorganisasi.',
-            'Melakukan pengujian fungsional menggunakan metode Black Box Testing untuk memastikan fitur sistem berjalan sesuai kebutuhan.',
+
+            'Melakukan komunikasi dan penggalian informasi bersama stakeholder untuk memahami proses bisnis, kendala administrasi, serta kebutuhan pengguna pada Unit Bimbingan Konseling.',
+
+            'Menganalisis kebutuhan fungsional sistem dan mengidentifikasi kebutuhan berdasarkan peran serta hak akses pengguna.',
+
+            'Menerapkan model Prototype sebagai metode pengembangan sistem melalui tahapan komunikasi, perencanaan, pemodelan, konstruksi, dan evaluasi prototype.',
+
+            'Menyusun pemodelan sistem menggunakan Unified Modeling Language (UML), meliputi Use Case Diagram, Activity Diagram, Sequence Diagram, dan Class Diagram.',
+
+            'Merancang antarmuka UI/UX sebagai acuan visual dan interaksi pengguna dalam sistem informasi bimbingan konseling.',
+
+            'Mengembangkan sistem informasi berbasis web menggunakan PHP, Laravel, dan MySQL berdasarkan hasil analisis kebutuhan serta rancangan sistem.',
+
+            'Mengimplementasikan pengelolaan data konseling siswa untuk mendukung administrasi dan dokumentasi layanan Bimbingan Konseling.',
+
+            'Mengembangkan fitur rekam jejak siswa untuk membantu Unit BK dalam melihat riwayat bimbingan dan konseling.',
+
+            'Mengimplementasikan penjadwalan konseling secara digital agar pelaksanaan layanan Bimbingan Konseling lebih terorganisasi.',
+
+            'Melakukan pengujian fungsional menggunakan metode Black Box Testing untuk memeriksa kesesuaian fungsi sistem dengan kebutuhan yang telah ditentukan.',
           ],
 
           image: 'assets/projects/bk1-front.png',
@@ -342,7 +372,7 @@ window.SITE = {
 
           imageAlt: 'Sistem Informasi Bimbingan Konseling SIMBEKA',
 
-          tags: ['PHP', 'Laravel', 'MySQL', 'Software Engineering', 'System Development', 'Model Prototype', 'Analisis Kebutuhan', 'UML', 'Sistem Informasi', 'Bimbingan Konseling', 'Black Box Testing'],
+          tags: ['PHP', 'Laravel', 'MySQL', 'Software Engineering', 'System Development', 'Model Prototype', 'Analisis Kebutuhan', 'UML', 'UI/UX Design', 'Sistem Informasi', 'Bimbingan Konseling', 'Black Box Testing'],
 
           demo: '',
           repo: '',
@@ -350,24 +380,33 @@ window.SITE = {
           publication: 'https://ejournal.sisfokomtek.org/index.php/jikom/article/view/2925/2092',
         },
 
-        //fortyseven laundry
+        // ------------------------------------------------------
+        // FORTY SEVEN LAUNDRY
+        // ------------------------------------------------------
         {
           title: 'Forty Seven Laundry - Website Layanan Laundry',
 
-          description: 'Website layanan laundry berbasis web untuk memudahkan pelanggan mengakses informasi layanan, harga, promo, dan pemesanan laundry secara online.',
+          description: 'Website layanan laundry berbasis web untuk menyajikan informasi layanan, harga, dan promo serta memudahkan pelanggan melakukan pemesanan secara online.',
 
           summary:
             'Merancang dan mengembangkan website untuk Forty Seven Laundry Pekanbaru sebagai media informasi dan promosi layanan laundry secara digital. Website menyediakan informasi layanan dan harga, promo, serta pemesanan melalui integrasi WhatsApp untuk memudahkan pelanggan menghubungi pihak laundry dan memanfaatkan layanan antar-jemput.',
 
           features: [
             'Menganalisis kebutuhan website sebagai media informasi, promosi, dan pemesanan layanan laundry secara online.',
-            'Merancang struktur dan antarmuka website untuk menyajikan informasi perusahaan, layanan, harga, dan promo secara terorganisasi.',
-            'Mengembangkan website menggunakan HTML, CSS, JavaScript, Python, dan framework Flask.',
-            'Mengintegrasikan MongoDB sebagai database untuk mendukung pengelolaan data aplikasi.',
-            'Mengimplementasikan fitur informasi layanan laundry, termasuk cuci komplet, setrika, dan cuci lipat.',
-            'Menyediakan informasi harga dan promo untuk membantu pelanggan memilih layanan sesuai kebutuhan.',
-            'Mengintegrasikan tombol pemesanan dengan WhatsApp agar pelanggan dapat langsung menghubungi pihak laundry.',
-            'Menyediakan informasi layanan antar-jemput untuk memudahkan pelanggan mengakses layanan laundry.',
+
+            'Menyusun struktur informasi dan merancang antarmuka website agar informasi perusahaan, layanan, harga, dan promo dapat disajikan secara terorganisasi.',
+
+            'Berkontribusi dalam pengembangan website menggunakan HTML, CSS, JavaScript, Python, dan framework Flask.',
+
+            'Menggunakan MongoDB sebagai basis data untuk mendukung penyimpanan dan pengelolaan data aplikasi.',
+
+            'Mengembangkan penyajian informasi layanan laundry, termasuk layanan cuci komplet, setrika, dan cuci lipat.',
+
+            'Menyajikan informasi harga dan promo agar pelanggan dapat mengetahui pilihan layanan yang tersedia.',
+
+            'Mengintegrasikan tombol pemesanan dengan WhatsApp agar pelanggan dapat menghubungi pihak laundry secara langsung.',
+
+            'Menyajikan informasi layanan antar-jemput untuk membantu pelanggan memahami pilihan layanan yang tersedia.',
           ],
 
           image: 'assets/projects/fsll-front.png',
@@ -376,30 +415,33 @@ window.SITE = {
 
           imageAlt: 'Website layanan dan pemesanan Forty Seven Laundry Pekanbaru',
 
-          tags: ['HTML', 'CSS', 'JavaScript', 'Python', 'Flask', 'MongoDB', 'Web Development', 'Responsive Web Design', 'Database Management', 'WhatsApp Integration'],
+          tags: ['HTML', 'CSS', 'JavaScript', 'Python', 'Flask', 'MongoDB', 'Web Development', 'Responsive Web Design', 'Database Management', 'WhatsApp Integration', 'Team Collaboration'],
 
           demo: '',
           repo: '',
         },
-        //RUANG ILMU
+
+        // ------------------------------------------------------
+        // RUANG ILMU
+        // ------------------------------------------------------
         {
           title: 'Ruang Ilmu — Online Learning Platform UI/UX Design',
 
-          description: 'Aplikasi mobile kursus online untuk memudahkan pengguna menemukan kursus, memantau progres, dan melanjutkan materi terakhir.',
+          description: 'Perancangan UI/UX aplikasi mobile kursus online untuk membantu pengguna menemukan kursus, memantau progres pembelajaran, dan melanjutkan aktivitas belajar.',
 
           summary:
-            'Ruang Ilmu dirancang dengan konsep pengalaman belajar yang berfokus pada kemudahan navigasi, keberlanjutan proses belajar, dan penyajian informasi kursus yang jelas. Proyek ini mencakup riset pengguna, perancangan alur dan struktur informasi, wireframing, design system, high-fidelity design, hingga prototype interaktif.',
+            'Merancang aplikasi mobile kursus online dengan pendekatan user-centered design. Proses perancangan mencakup identifikasi permasalahan dan kebutuhan pengguna, penyusunan User Persona, User Flow, Information Architecture, Sitemap, Wireframe, Design System, High-Fidelity Design, hingga Interactive Prototype. Rancangan kemudian dievaluasi melalui User Acceptance Testing (UAT) untuk memeriksa kesesuaian alur dan fungsi antarmuka dengan kebutuhan pengguna.',
 
           features: [
-            'Riset & User Persona: Mengidentifikasi kebutuhan pengguna melalui observasi terhadap permasalahan navigasi, pelacakan progres, dan transparansi informasi kursus. Temuan dirangkum dalam persona “Ahmad”, mahasiswa Sistem Informasi berusia 22 tahun, yang membutuhkan akses cepat ke kursus dan pelacakan materi terakhir.',
+            'Riset Pengguna & User Persona: Mengidentifikasi permasalahan terkait navigasi, pelacakan progres, dan kejelasan informasi kursus. Temuan dirangkum dalam persona “Ahmad”, mahasiswa Sistem Informasi berusia 22 tahun, yang membutuhkan akses cepat ke kursus dan kemudahan melanjutkan materi terakhir.',
 
-            'User Flow & Information Architecture: Menyusun user flow untuk proses Login/Registrasi, pendaftaran kursus, dan pembelajaran. Mengembangkan Sitemap untuk mengatur struktur halaman mulai dari Beranda, Katalog Kursus, Detail Kursus, hingga Kelas Saya.',
+            'User Flow & Information Architecture: Menyusun alur pengguna untuk proses Login/Registrasi, pendaftaran kursus, dan pembelajaran. Mengembangkan Sitemap untuk mengatur struktur halaman Beranda, Katalog Kursus, Detail Kursus, dan Kelas Saya.',
 
-            'Wireframe & Design System: Membuat wireframe menggunakan Whimsical, kemudian menyusun design system dengan gaya Clean Modern Flat Design dan Soft Card Elevation. Menggunakan font Inter, warna utama Sage/Olive Green (#606E59), aksen Light Mint Green (#E5FFD7), serta Soft Violet (#C486C1). Komponen kartu menggunakan radius 12 px dan ikon bergaya line art.',
+            'Wireframe & Design System: Membuat wireframe menggunakan Whimsical dan menyusun design system dengan gaya Clean Modern Flat Design dan Soft Card Elevation. Menggunakan font Inter, warna utama Sage/Olive Green (#606E59), aksen Light Mint Green (#E5FFD7), serta Soft Violet (#C486C1). Komponen kartu menggunakan radius 12 px dan ikon bergaya line art.',
 
-            'High-Fidelity & Prototype: Mengembangkan desain high-fidelity dan prototype interaktif menggunakan Figma. Mencakup halaman Login, Beranda, Katalog Kursus, Detail Kursus, Kelas Saya, dan Profil, dengan navigasi bawah empat menu: Beranda, Kursus, Kelas Saya, dan Profil.',
+            'High-Fidelity Design & Prototype: Mengembangkan desain high-fidelity dan prototype interaktif menggunakan Figma. Perancangan mencakup halaman Login, Beranda, Katalog Kursus, Detail Kursus, Kelas Saya, dan Profil, dengan navigasi bawah empat menu: Beranda, Kursus, Kelas Saya, dan Profil.',
 
-            'UAT & Iterasi Desain: Melakukan User Acceptance Testing terhadap 5 skenario, yaitu Login & Registrasi, Dashboard, Halaman Kursus, Detail Kelas, dan Kelas Saya. Seluruh skenario memperoleh hasil Sukses. Melakukan iterasi dengan mengubah tombol “Lanjut Belajar” menjadi “Lihat Jadwal Kelas” serta menambahkan halaman Jadwal Kelas.',
+            'UAT & Iterasi Desain: Melakukan User Acceptance Testing terhadap 5 skenario, yaitu Login & Registrasi, Dashboard, Halaman Kursus, Detail Kelas, dan Kelas Saya. Seluruh skenario memperoleh hasil Sukses. Melakukan iterasi desain dengan mengubah tombol “Lanjut Belajar” menjadi “Lihat Jadwal Kelas” serta menambahkan halaman Jadwal Kelas.',
           ],
 
           image: 'assets/projects/ruangilmu.png',
@@ -424,33 +466,35 @@ window.SITE = {
           repo: '',
         },
 
-        // ---- SKRIPSI ----
+        // ------------------------------------------------------
+        // SKRIPSI
+        // ------------------------------------------------------
         {
           title: 'Analisis User Experience Fitur Checkout Aplikasi Alfagift — Google HEART Framework',
 
-          description: 'Penelitian evaluasi User Experience pada fitur checkout aplikasi Alfagift menggunakan Google HEART Framework dengan pendekatan Goals-Signals-Metrics (GSM).',
+          description: 'Penelitian kuantitatif deskriptif untuk mengevaluasi User Experience pada keseluruhan alur checkout aplikasi Alfagift menggunakan Google HEART Framework dan pendekatan Goals-Signals-Metrics (GSM).',
 
           summary:
-            'Melakukan penelitian kuantitatif deskriptif untuk mengevaluasi pengalaman pengguna pada keseluruhan alur checkout aplikasi Alfagift, mulai dari keranjang belanja, penawaran promo, pengaturan pesanan, hingga pembayaran. Penelitian menggunakan lima dimensi Google HEART Framework untuk mengukur persepsi dan pengalaman pengguna serta mengidentifikasi aspek yang perlu ditingkatkan.',
+            'Melakukan penelitian kuantitatif deskriptif untuk mengevaluasi pengalaman pengguna pada keseluruhan alur checkout aplikasi Alfagift, mulai dari keranjang belanja, penawaran promo, pengaturan pesanan, hingga pembayaran dan penyelesaian transaksi. Penelitian menggunakan lima dimensi Google HEART Framework untuk mengukur persepsi pengguna dan mengidentifikasi aspek pengalaman checkout yang perlu ditingkatkan.',
 
           features: [
-            'Mengidentifikasi dan mengevaluasi pengalaman pengguna pada keseluruhan alur checkout Alfagift, mencakup 5 tahapan utama, yaitu keranjang belanja, penawaran promo, pengaturan pesanan, pembayaran, dan penyelesaian transaksi.',
+            'Mengidentifikasi dan mengevaluasi pengalaman pengguna pada keseluruhan alur checkout Alfagift, yang mencakup keranjang belanja, penawaran promo, pengaturan pesanan, pembayaran, dan penyelesaian transaksi.',
 
-            'Mengembangkan model evaluasi berdasarkan 5 dimensi Google HEART Framework, yaitu Happiness, Engagement, Adoption, Retention, dan Task Success, menggunakan pendekatan Goals-Signals-Metrics (GSM) untuk merumuskan tujuan, indikator keberhasilan, dan metrik pengukuran.',
+            'Menyusun model evaluasi berdasarkan lima dimensi Google HEART Framework, yaitu Happiness, Engagement, Adoption, Retention, dan Task Success. Pendekatan Goals-Signals-Metrics (GSM) digunakan untuk merumuskan tujuan, indikator keberhasilan, dan metrik pengukuran.',
 
-            'Menentukan kebutuhan sampel menggunakan rumus Lemeshow dengan hasil perhitungan 96,04 responden yang kemudian dibulatkan menjadi 100 responden. Pengambilan sampel menggunakan teknik Purposive Sampling dengan kriteria mahasiswa aktif Universitas Muhammadiyah Riau yang pernah melakukan transaksi melalui Alfagift.',
+            'Menentukan kebutuhan sampel menggunakan rumus Lemeshow dengan hasil perhitungan 96,04 responden yang dibulatkan menjadi 100 responden. Pengambilan sampel menggunakan teknik Purposive Sampling dengan kriteria mahasiswa aktif Universitas Muhammadiyah Riau yang pernah melakukan transaksi melalui Alfagift.',
 
             'Menyusun instrumen penelitian menggunakan kuesioner skala Likert 4 poin dan melakukan Pilot Test terhadap 30 responden untuk menguji kelayakan instrumen sebelum pengumpulan data utama.',
 
-            'Melakukan pengujian kualitas instrumen menggunakan Pearson Product Moment untuk uji validitas dan Cronbach’s Alpha untuk uji reliabilitas guna memastikan instrumen penelitian memenuhi persyaratan pengukuran.',
+            'Melakukan pengujian kualitas instrumen menggunakan Pearson Product Moment untuk uji validitas dan Cronbach’s Alpha untuk uji reliabilitas.',
 
-            'Mengolah data menggunakan analisis kuantitatif deskriptif dengan menghitung persentase capaian berdasarkan perbandingan skor aktual dan skor ideal. Hasil pengukuran diinterpretasikan menggunakan garis kontinum dengan 4 kategori penilaian.',
+            'Mengolah data menggunakan analisis kuantitatif deskriptif dengan menghitung persentase capaian berdasarkan perbandingan skor aktual dan skor ideal. Hasil pengukuran diinterpretasikan menggunakan garis kontinum dengan empat kategori penilaian.',
 
-            'Menerapkan pendekatan Goals-Signals-Metrics dengan menetapkan target capaian sebesar 70% pada setiap dimensi HEART. Hasil pengukuran menunjukkan Happiness 82,25%, Engagement 83,25%, Adoption 83,42%, Retention 76,17%, dan Task Success 81,25%.',
+            'Menetapkan target capaian sebesar 70% pada setiap dimensi HEART melalui pendekatan Goals-Signals-Metrics. Hasil pengukuran menunjukkan Happiness 82,25%, Engagement 83,25%, Adoption 83,42%, Retention 76,17%, dan Task Success 81,25%.',
 
-            'Memperoleh hasil evaluasi User Experience keseluruhan sebesar 81,32% dengan kategori Sangat Baik, melampaui target penelitian sebesar 70%. Adoption menjadi dimensi dengan capaian tertinggi, sedangkan Retention menjadi dimensi terendah.',
+            'Memperoleh hasil evaluasi User Experience keseluruhan sebesar 81,32% dengan kategori Sangat Baik, melampaui target penelitian sebesar 70%. Adoption menjadi dimensi dengan capaian tertinggi, sedangkan Retention menjadi dimensi dengan capaian terendah.',
 
-            'Mengidentifikasi aspek yang perlu ditingkatkan, terutama kecenderungan pengguna menjadikan Alfagift sebagai pilihan utama untuk berbelanja serta kendala kesalahan atau gangguan sistem selama proses checkout. Hasil evaluasi digunakan sebagai dasar penyusunan rekomendasi perbaikan pengalaman pengguna.',
+            'Mengidentifikasi aspek yang masih perlu ditingkatkan, terutama kecenderungan pengguna menjadikan Alfagift sebagai pilihan utama untuk berbelanja serta kendala kesalahan atau gangguan sistem selama proses checkout. Hasil evaluasi menjadi dasar penyusunan rekomendasi perbaikan pengalaman pengguna.',
           ],
 
           images: ['assets/projects/skripsi1.png', 'assets/projects/skripsi2.png', 'assets/projects/skripsi3.png', 'assets/projects/skripsi4.png'],
@@ -474,7 +518,6 @@ window.SITE = {
           ],
 
           demo: '',
-
           repo: '',
         },
       ],
@@ -495,7 +538,7 @@ window.SITE = {
           description: 'Mengikuti uji kompetensi BNSP skema Junior Web Developer melalui praktik pengembangan aplikasi berbasis web.',
 
           summary:
-            'Mengembangkan aplikasi berbasis web melalui penerapan antarmuka, logika pemrograman terstruktur, serta pengorganisasian kode dan sumber daya. Proses pengembangan juga mencakup penggunaan library dan komponen yang tersedia dengan memperhatikan guidelines serta best practices dalam penulisan kode.',
+            'Mengembangkan aplikasi berbasis web melalui penerapan antarmuka, logika pemrograman terstruktur, serta pengorganisasian kode dan sumber daya. Proses pengembangan juga mencakup penggunaan library dan komponen yang tersedia dengan memperhatikan guidelines serta praktik pengembangan yang baik.',
 
           image: 'assets/certificates/sertifikatjwd.jpeg',
 
@@ -513,20 +556,30 @@ window.SITE = {
           description: 'Mengikuti uji kompetensi BNSP skema UI/UX Design melalui perancangan aplikasi mobile kursus online “Ruang Ilmu”.',
 
           summary:
-            'Merancang UI/UX aplikasi mobile kursus online “Ruang Ilmu” sebagai proyek uji kompetensi BNSP bidang Desain Grafis dan Desain Komunikasi dengan skema UI/UX Design. Perancangan menerapkan pendekatan user-centered design untuk menghasilkan antarmuka yang mendukung kemudahan navigasi, keberlanjutan proses belajar, dan transparansi informasi kursus, mulai dari riset pengguna hingga pengujian prototype.',
+            'Merancang UI/UX aplikasi mobile kursus online “Ruang Ilmu” sebagai proyek uji kompetensi BNSP bidang Desain Grafis dan Desain Komunikasi dengan skema UI/UX Design. Perancangan menerapkan pendekatan user-centered design untuk menghasilkan antarmuka yang mendukung kemudahan navigasi, keberlanjutan proses belajar, dan kejelasan informasi kursus, mulai dari riset pengguna hingga pengujian prototype.',
 
           features: [
             'Menyusun Project Brief dan Design Brief sebagai dasar penentuan tujuan, ruang lingkup, karakteristik pengguna, dan arah visual aplikasi.',
+
             'Melakukan User Research untuk mengidentifikasi permasalahan dan kebutuhan pengguna terkait navigasi, informasi kursus, serta pelacakan progres belajar.',
+
             'Menyusun User Persona berdasarkan hasil riset sebagai representasi karakteristik, tujuan, kebutuhan, dan kendala pengguna.',
-            'Merancang User Flow yang mencakup alur Login/Registrasi, Pendaftaran Kursus, dan Kelas Saya hingga penyelesaian pembelajaran.',
+
+            'Merancang User Flow yang mencakup alur Login/Registrasi, Pendaftaran Kursus, dan Kelas Saya hingga proses pembelajaran.',
+
             'Menyusun Information Architecture dan Sitemap untuk menentukan hierarki halaman serta struktur navigasi aplikasi.',
+
             'Membuat Wireframe menggunakan Whimsical sebagai rancangan awal struktur dan tata letak antarmuka.',
+
             'Mengembangkan Design System yang mencakup palet warna, tipografi Inter, ikon, komponen navigasi, dan elemen antarmuka.',
+
             'Merancang High-Fidelity Design menggunakan Figma pada halaman Login, Beranda, Katalog Kursus, Detail Kursus, Kelas Saya, dan Profil Pengguna.',
+
             'Membuat Interactive Prototype untuk menggambarkan interaksi dan perpindahan antarhalaman aplikasi.',
+
             'Melakukan User Acceptance Testing (UAT) terhadap 5 skenario pengujian dengan seluruh skenario memperoleh hasil sukses.',
-            'Mengembangkan desain berdasarkan kebutuhan pengembangan, termasuk mengubah fitur Lanjut Belajar menjadi Lihat Jadwal Kelas dan menambahkan halaman Jadwal Kelas.',
+
+            'Mengembangkan desain berdasarkan hasil evaluasi, termasuk mengubah fitur Lanjut Belajar menjadi Lihat Jadwal Kelas dan menambahkan halaman Jadwal Kelas.',
           ],
 
           image: 'assets/certificates/sertifikasibnspuiux.jpeg',
@@ -562,7 +615,7 @@ window.SITE = {
           description: 'Mengikuti program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 di PT Global Investment Institusi (LearningX) dengan fokus pembelajaran Full Stack Web Development.',
 
           summary:
-            'Mengikuti program pembelajaran intensif Full Stack Web Development yang mencakup pengembangan aplikasi web secara menyeluruh, mulai dari sisi front-end, back-end, hingga pengelolaan database. Mempelajari dan menerapkan HTML, CSS, JavaScript, Bootstrap, AJAX, Python Flask, dan MongoDB melalui latihan praktis serta proyek akhir berbasis studi kasus nyata. Program ini juga mengembangkan keterampilan nonteknis, seperti critical thinking, time management, dan leadership untuk mendukung proses pengembangan aplikasi secara kolaboratif dan berorientasi pada kebutuhan pengguna.',
+            'Mengikuti program pembelajaran intensif Full Stack Web Development yang mencakup pengembangan aplikasi web dari sisi front-end, back-end, hingga pengelolaan database. Mempelajari dan menerapkan HTML, CSS, JavaScript, Bootstrap, AJAX, Python Flask, dan MongoDB melalui latihan praktis serta proyek akhir berbasis studi kasus nyata. Program ini juga mencakup pengembangan keterampilan nonteknis, seperti critical thinking, time management, dan leadership.',
 
           features: [
             'Front-End Development: Mempelajari dan menerapkan HTML, CSS, JavaScript, dan Bootstrap untuk membangun struktur, tampilan, serta interaksi antarmuka aplikasi web.',
@@ -573,9 +626,9 @@ window.SITE = {
 
             'Asynchronous Web Interaction: Menggunakan AJAX untuk mendukung pertukaran data antara client dan server tanpa perlu memuat ulang seluruh halaman.',
 
-            'Final Project: Mengimplementasikan kompetensi Full Stack Web Development melalui proyek akhir berbasis studi kasus nyata dengan mempertimbangkan kebutuhan pengguna dan fungsionalitas aplikasi.',
+            'Final Project: Menerapkan kompetensi Full Stack Web Development melalui proyek akhir berbasis studi kasus nyata dengan mempertimbangkan kebutuhan pengguna dan fungsionalitas aplikasi.',
 
-            'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk meningkatkan kemampuan pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
+            'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk mendukung pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
           ],
 
           image: 'assets/certificates/sertifikatmsibfullstackwebdevelopment.jpg',
@@ -585,7 +638,6 @@ window.SITE = {
           tags: ['MSIB Batch 7', 'LearningX', 'Full Stack Web Development', 'HTML', 'CSS', 'JavaScript', 'Bootstrap', 'AJAX', 'Python Flask', 'MongoDB', 'Critical Thinking', 'Time Management', 'Leadership', '2024'],
 
           demo: '',
-
           repo: '',
         },
 
@@ -593,6 +645,7 @@ window.SITE = {
           title: 'TOEFL - UPT Bahasa Universitas Muhammadiyah Riau',
 
           description: 'Sertifikat TOEFL yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
+
           summary: 'Sertifikat hasil pengukuran kemampuan bahasa Inggris yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
 
           image: 'assets/certificates/toefl.png',
@@ -609,7 +662,7 @@ window.SITE = {
           title: 'Microsoft Excel - Master Lookup Training',
 
           description:
-            'Mengikuti pelatihan Microsoft Excel - Master Lookup Training yang berfokus pada penguasaan fungsi Lookup dalam pencarian, pencocokan, dan pengambilan data dari tabel referensi. Materi mencakup VLOOKUP, HLOOKUP, INDEX, MATCH, kombinasi INDEX + MATCH, dan XLOOKUP. Pemahaman setiap fungsi diperkuat melalui penyelesaian beberapa study case sebagai praktik penerapan rumus dalam pengolahan data spreadsheet.',
+            'Mengikuti pelatihan Microsoft Excel - Master Lookup Training yang berfokus pada penggunaan fungsi Lookup untuk mencari, mencocokkan, dan mengambil data dari tabel referensi. Materi mencakup VLOOKUP, HLOOKUP, INDEX, MATCH, kombinasi INDEX + MATCH, dan XLOOKUP, disertai latihan study case sebagai praktik pengolahan data spreadsheet.',
 
           summary:
             'Pelatihan Microsoft Excel yang berfokus pada penguasaan fungsi Lookup untuk menelusuri dan mengambil data dari tabel referensi. Pembelajaran mencakup fungsi VLOOKUP, HLOOKUP, INDEX, MATCH, INDEX + MATCH, dan XLOOKUP, disertai praktik penyelesaian study case.',
@@ -627,7 +680,9 @@ window.SITE = {
 
             'Memahami sintaks, parameter, kelebihan, dan keterbatasan setiap fungsi Lookup, termasuk perbedaan pencarian vertikal dan horizontal serta fleksibilitas penggunaan INDEX + MATCH dan XLOOKUP.',
           ],
+
           image: 'assets/certificates/ridhoarya.jpg',
+
           imageAlt: 'Dokumentasi pelatihan Microsoft Excel - Master Lookup Training',
 
           tags: ['Microsoft Excel', 'Data Management', 'Data Processing', 'VLOOKUP', 'HLOOKUP', 'INDEX', 'MATCH', 'INDEX + MATCH', 'XLOOKUP', 'Spreadsheet', 'Lookup Functions', 'Study Case', 'Data Retrieval', '2026'],
@@ -663,14 +718,13 @@ window.SITE = {
           tags: ['LearningX', 'UI/UX Design', 'User-Centered Design', 'Wireframing', 'Figma', 'UI Design', 'Interactive Prototyping', 'Usability', '2024'],
 
           demo: '',
-
           repo: '',
         },
 
         {
           title: 'Teknologi Informasi dan Komunikasi - 3D Game Animation',
 
-          description: 'Mengikuti pelatihan 3D Game Animation di LearningX (PT Global Investment Institusi) dengan fokus pada pengenalan dan penerapan teknik animasi 3D untuk pengembangan game.',
+          description: 'Mengikuti pelatihan 3D Game Animation di LearningX (PT Global Investment Institusi) dengan fokus pada pengenalan teknik animasi tiga dimensi untuk pengembangan game.',
 
           summary:
             'Mengikuti program pembelajaran 3D Game Animation yang berfokus pada pengenalan teknik dasar animasi tiga dimensi untuk kebutuhan pengembangan game dan konten digital interaktif. Mempelajari proses pembuatan animasi objek 3D, pengembangan gerakan dan visual karakter maupun objek, serta memahami alur kerja animasi dalam menghasilkan elemen visual yang mendukung pengalaman interaktif.',
@@ -694,40 +748,39 @@ window.SITE = {
           tags: ['LearningX', '3D Game Animation', '3D Animation', '3D Object', 'Character Animation', 'Game Development', 'Digital Content', '2024'],
 
           demo: '',
-
           repo: '',
         },
 
         {
-          title: 'Seminar Data Analysis - Data is The New OiL',
+          title: 'Seminar Data Analysis - Data is The New Oil',
 
-          description: 'Mengikuti Seminar Data Analysis sebagai peserta dengan tema "Data is The New Oil" yang membahas prospek profesi Data Analyst serta peran analisis data dalam mengikuti perkembangan teknologi di era digital.',
+          description: 'Mengikuti Seminar Data Analysis sebagai peserta dengan tema “Data is The New Oil” yang membahas prospek profesi Data Analyst serta peran analisis data dalam perkembangan teknologi di era digital.',
 
           summary:
-            'Berpartisipasi sebagai peserta dalam Seminar Data Analysis bertema "Data is The New Oil". Kegiatan ini mengangkat topik mengenai profesi Data Analyst sebagai salah satu bidang yang menjanjikan seiring dengan kemajuan teknologi. Keikutsertaan dalam seminar ini menjadi bagian dari upaya memperluas wawasan mengenai perkembangan dunia data dan relevansinya terhadap kebutuhan di era digital,',
+            'Berpartisipasi sebagai peserta dalam Seminar Data Analysis bertema “Data is The New Oil”. Kegiatan ini membahas prospek profesi Data Analyst serta pentingnya pemanfaatan data seiring perkembangan teknologi. Keikutsertaan dalam seminar menjadi bagian dari upaya memperluas wawasan mengenai bidang analisis data dan relevansinya terhadap kebutuhan di era digital.',
 
           features: [
             'Wawasan Profesi Data Analyst: Mengikuti pembahasan mengenai prospek profesi Data Analyst sebagai bidang yang memiliki peluang di tengah perkembangan teknologi dan meningkatnya kebutuhan pemanfaatan data.',
 
-            'Perkembangan Teknologi dan Data : Memperluas wawasan mengenai pentingnya data dalam era digital melalui tema "Data is The New Oil" yang menyoroti nilai strategis data dalam perkembangan teknologi.',
+            'Perkembangan Teknologi dan Data: Memperluas wawasan mengenai pentingnya data dalam era digital melalui tema “Data is The New Oil” yang menyoroti nilai strategis data dalam perkembangan teknologi.',
 
-            'Pengembangan Wawasan : Memperoleh perspektif tambahan mengenai bidang analisis data dan peluang pengembangan kompetensi yang relevan dengan disiplin ilmu Sistem Informasi.',
+            'Pengembangan Wawasan: Memperoleh perspektif tambahan mengenai bidang analisis data dan peluang pengembangan kompetensi yang relevan dengan disiplin ilmu Sistem Informasi.',
           ],
 
           image: 'assets/certificates/dataanalis.png',
 
-          imageAlt: 'Sertifikat Peserta Data Analyst',
+          imageAlt: 'Sertifikat peserta Seminar Data Analysis',
 
           tags: ['Seminar', 'Data Analysis', 'Data Analyst', 'Data is The New Oil', 'Technology Trends', 'Digital Era', 'Information Systems', 'Professional Development', 'Participant'],
-          demo: '',
 
+          demo: '',
           repo: '',
         },
       ],
     },
 
     // ------------------------------------------------------
-    // 3. Sertifikasi Kegiatan (Seminar, Workshop, dsb.)
+    // 3. SERTIFIKASI KEGIATAN (SEMINAR, WORKSHOP, DLL.)
     // ------------------------------------------------------
     {
       id: 'activity-certificates',
@@ -739,92 +792,116 @@ window.SITE = {
           title: 'Panitia RADIUS - Ramadhan Asik di UMRI Bersama Sistem Informasi 2024/2025',
 
           description:
-            'Berpartisipasi sebagai panitia dalam kegiatan Ramadhan Asik di UMRI Bersama Sistem Informasi periode 2024/2025. Keterlibatan menjadi bagian dari pengalaman organisasi dalam mendukung pelaksanaan kegiatan kemahasiswaan yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi selama bulan ramadhan. ',
+            'Berpartisipasi sebagai panitia dalam kegiatan Ramadhan Asik di UMRI Bersama Sistem Informasi (RADIUS) periode 2024/2025. Keterlibatan ini menjadi bagian dari pengalaman organisasi dalam mendukung pelaksanaan kegiatan kemahasiswaan yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi selama bulan Ramadan.',
 
           summary:
             'Pengalaman kepanitiaan dalam kegiatan RADIUS menjadi bagian dari keterlibatan aktif dalam organisasi kemahasiswaan. Kegiatan ini memberikan pengalaman dalam mendukung penyelenggaraan program Himpunan Mahasiswa Sistem Informasi selama bulan Ramadan.',
 
           image: 'assets/certificates/radius.png',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-          tags: ['Kepanitiaan', 'Organizational Training', 'Kegiatan Ramadhan ', 'HIMA Sistem Informasi', '2023/2024'],
+
+          imageAlt: 'Sertifikat kepanitiaan kegiatan RADIUS',
+
+          tags: ['Kepanitiaan', 'Organizational Experience', 'Kegiatan Ramadan', 'HIMA Sistem Informasi', '2024/2025'],
+
           demo: '',
           repo: '',
         },
+
         {
           title: 'Peserta Latihan Dasar Organisasi (LDO) 2024/2025',
 
           description:
-            'Berpartisipasi sebagai panitia dalam kegiatan Latihan Dasar Organisasi (LDO) yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi Universitas Muhammadiyah Riau pada 27 April 2024. Kegiatan ini bertujuan untuk membekali peserta dengan pemahaman dasar mengenai organisasi, kepemimpinan, dan kerja sama tim guna mendukung pengembangan karakter serta kemampuan berorganisasi mahasiswa',
+            'Berpartisipasi sebagai peserta dalam kegiatan Latihan Dasar Organisasi (LDO) yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi Universitas Muhammadiyah Riau pada 27 April 2024. Kegiatan ini memberikan pembekalan mengenai dasar organisasi, kepemimpinan, dan kerja sama tim untuk mendukung pengembangan karakter serta kemampuan berorganisasi mahasiswa.',
 
           summary:
             'Kegiatan Latihan Dasar Organisasi memberikan pembekalan mengenai dasar-dasar organisasi, kepemimpinan, dan kerja sama tim. Pengalaman ini mendukung pengembangan karakter serta pemahaman mengenai tanggung jawab dalam lingkungan organisasi kemahasiswaan.',
 
           image: 'assets/certificates/panitialdo24.jpeg',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-          tags: ['Kepanitiaan', 'Organizational Development', 'Leadership', 'HIMAS Sistem Informasi', 'Teamwork'],
+
+          imageAlt: 'Sertifikat peserta Latihan Dasar Organisasi',
+
+          tags: ['Peserta', 'Organizational Development', 'Leadership', 'HIMA Sistem Informasi', 'Teamwork', '2024/2025'],
+
           demo: '',
           repo: '',
         },
+
         {
           title: 'Panitia Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) 2024/2025',
 
           description:
-            'Berperan sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Tahun Akademik 2024/2025. Bertanggung jawab mendukung pelaksanaan program orientasi mahasiswa baru, membantu koordinasi kegiatan, serta memastikan kelancaran penyampaian informasi terkait kehidupan akademik, lingkungan kampus, dan aktivitas kemahasiswaan guna mendukung proses adaptasi mahasiswa baru di lingkungan perguruan tinggi.',
+            'Berperan sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Tahun Akademik 2024/2025. Mendukung pelaksanaan program orientasi mahasiswa baru, membantu koordinasi kegiatan, serta memastikan kelancaran penyampaian informasi mengenai kehidupan akademik, lingkungan kampus, dan aktivitas kemahasiswaan.',
 
           summary:
             'Pengalaman sebagai panitia PKKMB berfokus pada dukungan pelaksanaan orientasi mahasiswa baru. Kegiatan ini memberikan pengalaman dalam koordinasi kegiatan serta membantu mahasiswa baru mengenal kehidupan akademik, lingkungan kampus, dan aktivitas kemahasiswaan.',
 
           image: 'assets/certificates/panitiapkkmb24.png',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-          tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2024/2025'],
+
+          imageAlt: 'Sertifikat kepanitiaan Pengenalan Kehidupan Kampus Mahasiswa Baru',
+
+          tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB', 'HIMA Sistem Informasi', '2024/2025'],
+
           demo: '',
           repo: '',
         },
+
         {
           title: 'Panitia Kemah Kaderisasi Sistem Informasi (KKSI) VII 2024/2025',
 
           description:
-            'Berpartisipasi sebagai panitia dalam kegiatan Kemah Kaderisasi Sistem Informasi (KKSI) VII tahun 2025. Kegiatan ini merupakan bagian dari program kaderisasi Himpunan Mahasiswa Sistem Informasi yang berorientasi pada pengenalan organisasi, pembentukan karakter, serta pengembangan kebersamaan dan solidaritas antarmahasiswa Sistem Informasi.',
+            'Berpartisipasi sebagai panitia dalam kegiatan Kemah Kaderisasi Sistem Informasi (KKSI) VII tahun 2025. Kegiatan ini merupakan bagian dari program kaderisasi Himpunan Mahasiswa Sistem Informasi yang berorientasi pada pengenalan organisasi, pembentukan karakter, serta pengembangan kebersamaan dan solidaritas antarmahasiswa.',
 
           summary:
             'Keterlibatan dalam kegiatan KKSI VII menjadi pengalaman dalam mendukung program kaderisasi Himpunan Mahasiswa Sistem Informasi. Kegiatan ini berorientasi pada pengenalan organisasi, pembentukan karakter, serta penguatan kebersamaan dan solidaritas antarmahasiswa.',
 
           image: 'assets/certificates/panitiakksi24.jpeg',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          imageAlt: 'Sertifikat kepanitiaan Kemah Kaderisasi Sistem Informasi VII',
+
           tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2024/2025'],
+
           demo: '',
           repo: '',
         },
+
         {
-          title: 'Peserta Latihan Dasar Organisasi(LDO) 2023/2024',
+          title: 'Peserta Latihan Dasar Organisasi (LDO) 2023/2024',
 
           description:
-            'Berpartisipasi sebagai peserta dalam kegiatan Latihan Dasar Organisasi (LDO) periode 2024/2023. Kegiatan ini merupakan bagian dari proses pembinaan mahasiswa untuk mengenal dasar-dasar organisasi, memahami nilai kerja sama, serta mengembangkan kesiapan dalam berorganisasi dan menjalankan tanggung jawab sebagai anggota organisasi kemahasiswaan.',
+            'Berpartisipasi sebagai peserta dalam kegiatan Latihan Dasar Organisasi (LDO) periode 2023/2024. Kegiatan ini menjadi bagian dari proses pembinaan mahasiswa untuk mengenal dasar-dasar organisasi, memahami nilai kerja sama, serta mengembangkan kesiapan dalam berorganisasi dan menjalankan tanggung jawab sebagai anggota organisasi kemahasiswaan.',
 
           summary:
             'Keikutsertaan dalam Latihan Dasar Organisasi memberikan pengalaman pembelajaran mengenai dasar-dasar organisasi, kerja sama, dan tanggung jawab. Kegiatan ini menjadi bagian dari proses pengembangan diri dan kesiapan untuk berpartisipasi dalam organisasi kemahasiswaan.',
 
           image: 'assets/certificates/pesertaldo23.png',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-          tags: ['Kepanitiaan', 'Organizational Training', 'Pengembangan Organisasi', 'HIMAS Sistem Informasi', '2023/2024'],
+
+          imageAlt: 'Sertifikat peserta Latihan Dasar Organisasi',
+
+          tags: ['Peserta', 'Organizational Training', 'Pengembangan Organisasi', 'HIMA Sistem Informasi', '2023/2024'],
+
           demo: '',
           repo: '',
         },
+
         {
           title: 'Panitia Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) 2023/2024',
 
           description:
-            'Berpartisipasi sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) periode 2023/2024. Keterlibatan ini memberikan pengalaman dalam kegiatan kemahasiswaan yang mendukung proses pengenalan lingkungan perguruan tinggi kepada mahasiswa baru.',
+            'Berpartisipasi sebagai panitia dalam kegiatan Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) periode 2023/2024. Keterlibatan ini memberikan pengalaman dalam mendukung kegiatan kemahasiswaan dan proses pengenalan lingkungan perguruan tinggi kepada mahasiswa baru.',
 
           summary:
             'Pengalaman sebagai panitia PKKMB menjadi bagian dari keterlibatan dalam kegiatan kemahasiswaan. Kegiatan ini mendukung proses pengenalan lingkungan perguruan tinggi serta membantu mahasiswa baru beradaptasi dengan kehidupan kampus.',
 
           image: 'assets/certificates/panitiapkkmb23.png',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
-          tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB ', 'HIMA Sistem Informasi', '2023/2024'],
+
+          imageAlt: 'Sertifikat kepanitiaan Pengenalan Kehidupan Kampus Mahasiswa Baru',
+
+          tags: ['Kepanitiaan', 'Orientasi Mahasiswa Baru', 'Student Engagement', 'PKKMB', 'HIMA Sistem Informasi', '2023/2024'],
+
           demo: '',
           repo: '',
         },
+
         {
           title: 'Panitia Kemah Kaderisasi Sistem Informasi (KKSI) VI 2023/2024',
 
@@ -835,23 +912,30 @@ window.SITE = {
             'Keterlibatan dalam KKSI VI memberikan pengalaman kepanitiaan dalam program kaderisasi Himpunan Mahasiswa Sistem Informasi. Kegiatan ini mendukung pengenalan organisasi, pembinaan anggota, serta penguatan kebersamaan dan solidaritas mahasiswa.',
 
           image: 'assets/certificates/panitiakksi23.png',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          imageAlt: 'Sertifikat kepanitiaan Kemah Kaderisasi Sistem Informasi VI',
+
           tags: ['Kepanitiaan', 'Organizational Experience', 'Kaderisasi', 'HIMA Sistem Informasi', '2023/2024'],
+
           demo: '',
           repo: '',
         },
+
         {
           title: 'Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) - Selat Guntung',
 
           description:
-            'Mengikuti kegiatan Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) di Selat Guntung sebagai bagian dari pengalaman pengabdian kepada masyarakat. Kegiatan ini menjadi kesempatan untuk memperoleh pengalaman pembelajaran di luar lingkungan kampus melalui keterlibatan dalam program Kuliah Kerja Nyata bersama masyarakat.',
+            'Mengikuti kegiatan Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) di Selat Guntung sebagai bagian dari pengalaman pengabdian kepada masyarakat. Kegiatan ini memberikan kesempatan untuk terlibat dalam program kemasyarakatan, berinteraksi dengan warga, dan menerapkan pembelajaran di luar lingkungan kampus.',
 
           summary:
             'Kegiatan KKN MAs di Selat Guntung menjadi pengalaman pembelajaran langsung di tengah masyarakat. Melalui kegiatan ini, diperoleh pengalaman dalam pengabdian masyarakat, interaksi sosial, serta keterlibatan dalam program Kuliah Kerja Nyata.',
 
           image: 'assets/certificates/KKN.png',
-          imageAlt: 'Sertifikat keikutsertaan [Nama Kegiatan]',
+
+          imageAlt: 'Sertifikat keikutsertaan Kuliah Kerja Nyata Muhammadiyah Aisyiyah',
+
           tags: ['Peserta KKN', 'KKN Muhammadiyah Aisyiyah', 'Pengabdian Masyarakat', 'Community Engagement'],
+
           demo: '',
           repo: '',
         },
@@ -859,7 +943,7 @@ window.SITE = {
     },
 
     // ------------------------------------------------------
-    // 3. PRESTASI & PUBLIKASI
+    // 4. PRESTASI & PUBLIKASI
     // ------------------------------------------------------
     {
       id: 'achievements',
@@ -870,10 +954,10 @@ window.SITE = {
         {
           title: 'MSIB Batch 7 - Full Stack Web Development',
 
-          description: 'Mengikuti program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 di PT Global Investment Institusi (LearningX) dengan fokus pembelajaran Full Stack Web Development.',
+          description: 'Terpilih sebagai peserta program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 di PT Global Investment Institusi (LearningX) dengan fokus pembelajaran Full Stack Web Development.',
 
           summary:
-            'Terpilih sebagai salah satu peserta dari Universitas Muhammadiyah Riau dalam program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 yang diselenggarakan oleh Kemendikbudristek, dengan mitra PT Global Investment Institusi (LearningX) pada bidang Full Stack Web Development. Program ini memberikan kesempatan untuk mengembangkan kompetensi di bidang teknologi informasi melalui pembelajaran intensif, praktik pengembangan aplikasi web, serta pengerjaan proyek berbasis studi kasus nyata selama satu semester,',
+            'Terpilih sebagai salah satu peserta dari Universitas Muhammadiyah Riau dalam program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 yang diselenggarakan oleh Kemendikbudristek dengan mitra PT Global Investment Institusi (LearningX) pada bidang Full Stack Web Development. Program berlangsung selama satu semester dan mencakup pembelajaran intensif, praktik pengembangan aplikasi web, serta pengerjaan proyek akhir berbasis studi kasus nyata.',
 
           features: [
             'Front-End Development: Mempelajari dan menerapkan HTML, CSS, JavaScript, dan Bootstrap untuk membangun struktur, tampilan, serta interaksi antarmuka aplikasi web.',
@@ -884,9 +968,9 @@ window.SITE = {
 
             'Asynchronous Web Interaction: Menggunakan AJAX untuk mendukung pertukaran data antara client dan server tanpa perlu memuat ulang seluruh halaman.',
 
-            'Final Project: Mengimplementasikan kompetensi Full Stack Web Development melalui proyek akhir berbasis studi kasus nyata dengan mempertimbangkan kebutuhan pengguna dan fungsionalitas aplikasi.',
+            'Final Project: Menerapkan kompetensi Full Stack Web Development melalui proyek akhir berbasis studi kasus nyata dengan mempertimbangkan kebutuhan pengguna dan fungsionalitas aplikasi.',
 
-            'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk meningkatkan kemampuan pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
+            'Soft Skill Development: Mengembangkan kemampuan critical thinking, time management, dan leadership untuk mendukung pemecahan masalah, pengelolaan pekerjaan, serta koordinasi dalam proses pengembangan proyek.',
           ],
 
           image: 'assets/certificates/sertifikatmsibfullstackwebdevelopment.jpg',
@@ -896,42 +980,43 @@ window.SITE = {
           tags: ['MSIB Batch 7', 'LearningX', 'Full Stack Web Development', 'HTML', 'CSS', 'JavaScript', 'Bootstrap', 'AJAX', 'Python Flask', 'MongoDB', 'Critical Thinking', 'Time Management', 'Leadership', '2024'],
 
           demo: '',
-
           repo: '',
         },
 
         {
-          title: 'Publikasi Ilmiah - Kontributor UI/UX Design SIMBEKA',
+          title: 'Publikasi Ilmiah - Kontributor Pengembangan SIMBEKA',
 
-          description: 'Berkontribusi dalam proses analisis kebutuhan dan perancangan UI/UX Design Sistem Informasi Bimbingan Konseling (SIMBEKA) berbasis web pada SMK Muhammadiyah 3 Pekanbaru sebelum tahap implementasi sistem.',
+          description:
+            'Berkontribusi dalam keseluruhan proses pengembangan Sistem Informasi Bimbingan Konseling (SIMBEKA) berbasis web di SMK Muhammadiyah 3 Pekanbaru, mulai dari analisis kebutuhan, pemodelan sistem, perancangan UI/UX, hingga pengembangan dan evaluasi sistem.',
 
           summary:
-            'Terlibat dalam proses pengembangan SIMBEKA menggunakan metode Prototype, dengan kontribusi utama pada analisis kebutuhan pengguna, pemodelan proses bisnis, dan perancangan antarmuka UI/UX sebagai acuan pembangunan sistem informasi bimbingan konseling berbasis web.',
+            'Mengembangkan sistem informasi bimbingan konseling (SIMBEKA) untuk mendigitalisasi proses administrasi dan pengelolaan layanan BK. Sistem dirancang menggunakan model Prototype dengan pendekatan pemodelan UML, serta dikembangkan untuk memfasilitasi pengelolaan data konseling siswa, pemantauan rekam jejak, dan penjadwalan layanan konseling secara terintegrasi.',
 
           features: [
             'Communication: Berpartisipasi dalam komunikasi dan penggalian kebutuhan bersama stakeholder melalui wawancara untuk memahami proses bisnis, permasalahan, serta kebutuhan pengguna sistem bimbingan konseling.',
 
-            'Quick Plan: Berkontribusi dalam mengidentifikasi dan menganalisis permasalahan serta kebutuhan sistem SIMBEKA, termasuk mengelompokkan kebutuhan berdasarkan hak akses dan peran pengguna.',
+            'Quick Plan: Mengidentifikasi dan menganalisis permasalahan serta kebutuhan sistem SIMBEKA, termasuk mengelompokkan kebutuhan berdasarkan hak akses dan peran pengguna.',
 
-            'Modelling Quick Design: Terlibat dalam pemodelan sistem menggunakan Unified Modeling Language (UML), meliputi Use Case Diagram, Activity Diagram, Sequence Diagram, dan Class Diagram sebagai dasar perancangan sistem.',
+            'Modelling Quick Design: Menyusun pemodelan sistem menggunakan Unified Modeling Language (UML), meliputi Use Case Diagram, Activity Diagram, Sequence Diagram, dan Class Diagram sebagai dasar perancangan sistem.',
 
-            'UI/UX Design: Berkontribusi dalam menerjemahkan hasil analisis kebutuhan dan pemodelan sistem ke dalam rancangan antarmuka UI/UX SIMBEKA sebagai acuan visual dan interaksi pengguna sebelum sistem dikembangkan.',
+            'UI/UX Design: Menerjemahkan hasil analisis kebutuhan dan pemodelan sistem ke dalam rancangan antarmuka UI/UX SIMBEKA sebagai acuan visual dan interaksi pengguna.',
 
-            'Construction of Prototype: Berpartisipasi dalam proses pengembangan prototype dengan mengacu pada hasil analisis kebutuhan dan rancangan sistem, serta berkolaborasi dalam proses transisi desain menuju implementasi berbasis Laravel, PHP, dan MySQL.',
+            'Construction of Prototype: Berkontribusi dalam proses pengembangan prototype berdasarkan hasil analisis kebutuhan dan rancangan sistem, serta berkolaborasi dalam implementasi sistem berbasis Laravel, PHP, dan MySQL.',
 
-            'Deployment, Delivery and Feedback: Terlibat dalam proses evaluasi dan umpan balik terhadap prototype atau sistem untuk memastikan rancangan dan fungsionalitas yang dikembangkan sesuai dengan kebutuhan pengguna.',
+            'Deployment, Delivery and Feedback: Terlibat dalam proses evaluasi dan pemberian umpan balik terhadap prototype atau sistem untuk memastikan rancangan dan fungsionalitas yang dikembangkan sesuai dengan kebutuhan pengguna.',
           ],
 
           image: 'assets/documents/jurnal1.png',
 
-          imageAlt: 'Publikasi ilmiah mengenai perancangan dan pembangunan Sistem Informasi Bimbingan Konseling SIMBEKA',
+          imageAlt: 'Publikasi ilmiah mengenai pengembangan Sistem Informasi Bimbingan Konseling SIMBEKA',
 
-          tags: ['Publikasi Ilmiah', 'UI/UX Design', 'System Analysis', 'Prototyping', 'User Requirements', 'UML', 'Information System', 'SIMBEKA', '2024'],
+          tags: ['Publikasi Ilmiah', 'System Analysis', 'UI/UX Design', 'System Development', 'Prototyping', 'User Requirements', 'UML', 'Information System', 'SIMBEKA', '2024'],
 
           demo: 'https://ejournal.sisfokomtek.org/index.php/jikom/article/view/2925/2092',
 
           repo: '',
         },
+
         {
           title: 'Publikasi Ilmiah - Penulis Keempat',
 
@@ -961,26 +1046,27 @@ window.SITE = {
       id: 'techstack',
       label: 'Keahlian',
       icon: 'i-chip',
-      display: 'tiles',
+      display: 'logos',
 
       items: [
-        { title: 'PHP', description: 'Pemrograman Sisi Server' },
-        { title: 'Laravel 10', description: 'Framework Pengembangan Aplikasi Web' },
-        { title: 'HTML & CSS', description: 'Struktur dan Tampilan Halaman Web' },
-        { title: 'JavaScript', description: 'Pengembangan Interaktivitas Web' },
-        { title: 'Bootstrap', description: 'Framework Antarmuka Responsif' },
-        { title: 'Visual Studio Code', description: 'Lingkungan Pengembangan Kode' },
-        { title: 'MySQL', description: 'Pengelolaan Basis Data Relasional' },
-        { title: 'SQL Query', description: 'CRUD, JOIN, dan Pengolahan Data' },
-        { title: 'Database Design', description: 'Perancangan Basis Data' },
-        { title: 'System Analysis & Design', description: 'Analisis dan Perancangan Sistem' },
-        { title: 'Business Process Analysis', description: 'Analisis Proses Bisnis' },
-        { title: 'SWOT & Stakeholder Analysis', description: 'Analisis Strategi dan Pemangku Kepentingan' },
-        { title: 'UI/UX Design', description: 'Wireframe, Prototipe, dan Desain Antarmuka' },
-        { title: 'Black Box Testing', description: 'Pengujian Fungsionalitas Aplikasi' },
-        { title: 'SPSS', description: 'Analisis Data Statistik' },
-        { title: 'Microsoft Office', description: 'Word, Excel, dan PowerPoint' },
-        { title: 'Google Workspace', description: 'Docs dan Sheets' },
+        { title: 'HTML5', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg' },
+        { title: 'CSS3', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg' },
+        { title: 'JavaScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
+        { title: 'Bootstrap', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg' },
+        { title: 'PHP', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg' },
+        { title: 'Laravel', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg' },
+        { title: 'Python', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
+        { title: 'Flask', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg' },
+        { title: 'MySQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg' },
+        { title: 'MongoDB', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg' },
+        { title: 'SQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqldeveloper/sqldeveloper-original.svg' },
+        { title: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
+        { title: 'GitHub', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg' },
+        { title: 'Visual Studio Code', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg' },
+        { title: 'Figma', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg' },
+        { title: 'Vercel', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg' },
+        { title: 'Microsoft Office', icon: 'https://cdn.simpleicons.org/microsoftoffice' },
+        { title: 'Google Workspace', icon: 'https://cdn.simpleicons.org/googleworkspace' },
       ],
     },
   ],
