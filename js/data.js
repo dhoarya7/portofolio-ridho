@@ -45,12 +45,12 @@ window.SITE = {
   hero: {
     welcome: 'Halo, Saya Ridho Arya Farliando.',
 
-    headline: 'Information Systems | Web Development | UI/UX Design',
+    headline: 'Information Systems | Web Developer | UI/UX Design',
 
     description:
       'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Memiliki pengalaman dalam analisis kebutuhan pengguna, analisis dan perancangan sistem informasi, pengembangan aplikasi web menggunakan PHP, Laravel, dan MySQL, serta perancangan UI/UX menggunakan Figma.',
 
-    roles: ['Web Development', 'System Analysis', 'Business Process Analysis', 'UI/UX Design'],
+    roles: ['Web Developer', 'System Analysis', 'Business Process Analysis', 'UI/UX Design'],
 
     primaryButton: 'Jelajahi Proyek Saya',
     secondaryButton: 'Hubungi Saya',
