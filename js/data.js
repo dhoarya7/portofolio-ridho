@@ -45,12 +45,12 @@ window.SITE = {
   hero: {
     welcome: 'Halo, Saya Ridho Arya Farliando.',
 
-    headline: 'Business Analysis, System Development & UI/UX Design',
+    headline: 'WEB DEVELOPER, System Development & UI/UX Design',
 
     description:
       'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Terbiasa mengidentifikasi permasalahan, menganalisis kebutuhan pengguna, merancang solusi digital, hingga menguji dan mengevaluasi sistem, serta mengembangkan aplikasi web dengan PHP, Laravel, dan MySQL.',
 
-    roles: ['Business Analysis', 'System Development', 'Data Management', 'UI/UX Design'],
+    roles: ['WEB DEVELOPER', 'System Development', 'Data Management', 'UI/UX Design'],
 
     primaryButton: 'Jelajahi Proyek Saya',
     secondaryButton: 'Hubungi Saya',
@@ -276,7 +276,7 @@ window.SITE = {
       icon: 'i-code',
       items: [
         {
-          title: 'Kartama Carwash — Website Operasional Pencatatan Transaksi & Tracking',
+          title: 'Kartama Carwash - Website Operasional Pencatatan Transaksi & Tracking',
           description: 'Aplikasi manajemen operasional berbasis web yang dirancang untuk mendukung pencatatan transaksi, tracking pengerjaan kendaraan, dan pengelolaan laporan pada Kartama Carwash.',
           summary: 'Merancang dan mengembangkan aplikasi berbasis web untuk mendukung pengelolaan transaksi, pemantauan proses pencucian kendaraan, serta otomatisasi laporan operasional pada Kartama Carwash.',
           features: [
@@ -315,7 +315,72 @@ window.SITE = {
           demo: '',
           repo: '',
         },
+        //simbeka
+        {
+          title: 'SIMBEKA - Sistem Informasi Bimbingan Konseling Berbasis Web',
 
+          description: 'Sistem informasi berbasis web untuk mengelola layanan bimbingan konseling, rekam jejak siswa, dan penjadwalan konseling di SMK Muhammadiyah 3 Pekanbaru.',
+
+          summary:
+            'Mengembangkan sistem informasi bimbingan konseling (SIMBEKA) untuk mendigitalisasi proses administrasi dan pengelolaan layanan BK. Sistem dirancang menggunakan model Prototype dengan pendekatan pemodelan UML, serta dikembangkan untuk memfasilitasi pengelolaan data konseling siswa, pemantauan rekam jejak, dan penjadwalan layanan konseling secara terintegrasi.',
+
+          features: [
+            'Mengidentifikasi permasalahan administrasi dan pengarsipan data bimbingan konseling yang sebelumnya dilakukan secara konvensional.',
+            'Menganalisis kebutuhan fungsional sistem berdasarkan kebutuhan pengguna pada Unit Bimbingan Konseling SMK Muhammadiyah 3 Pekanbaru.',
+            'Menerapkan model Prototype sebagai metode pengembangan sistem melalui tahapan komunikasi, perencanaan, pemodelan, konstruksi, dan evaluasi prototipe.',
+            'Menyusun perancangan sistem menggunakan Unified Modeling Language (UML) untuk menggambarkan proses dan interaksi antarpengguna.',
+            'Mengembangkan sistem informasi berbasis web menggunakan PHP, Laravel, dan MySQL.',
+            'Mengimplementasikan pengelolaan data konseling siswa untuk mendukung administrasi dan dokumentasi layanan BK.',
+            'Mengembangkan fitur pemantauan rekam jejak siswa untuk membantu Unit BK dalam melihat riwayat bimbingan dan konseling.',
+            'Mengimplementasikan penjadwalan konseling secara digital agar pelaksanaan layanan BK dapat lebih terorganisasi.',
+            'Melakukan pengujian fungsional menggunakan metode Black Box Testing untuk memastikan fitur sistem berjalan sesuai kebutuhan.',
+          ],
+
+          image: 'assets/projects/bk1-front.png',
+
+          images: ['assets/projects/bk1-front.png', 'assets/projects/bk2-front.png', 'assets/projects/bk3-front.png'],
+
+          imageAlt: 'Sistem Informasi Bimbingan Konseling SIMBEKA',
+
+          tags: ['PHP', 'Laravel', 'MySQL', 'Software Engineering', 'System Development', 'Model Prototype', 'Analisis Kebutuhan', 'UML', 'Sistem Informasi', 'Bimbingan Konseling', 'Black Box Testing'],
+
+          demo: '',
+          repo: '',
+
+          publication: 'https://ejournal.sisfokomtek.org/index.php/jikom/article/view/2925/2092',
+        },
+
+        //fortyseven laundry
+        {
+          title: 'Forty Seven Laundry - Website Layanan Laundry',
+
+          description: 'Website layanan laundry berbasis web untuk memudahkan pelanggan mengakses informasi layanan, harga, promo, dan pemesanan laundry secara online.',
+
+          summary:
+            'Merancang dan mengembangkan website untuk Forty Seven Laundry Pekanbaru sebagai media informasi dan promosi layanan laundry secara digital. Website menyediakan informasi layanan dan harga, promo, serta pemesanan melalui integrasi WhatsApp untuk memudahkan pelanggan menghubungi pihak laundry dan memanfaatkan layanan antar-jemput.',
+
+          features: [
+            'Menganalisis kebutuhan website sebagai media informasi, promosi, dan pemesanan layanan laundry secara online.',
+            'Merancang struktur dan antarmuka website untuk menyajikan informasi perusahaan, layanan, harga, dan promo secara terorganisasi.',
+            'Mengembangkan website menggunakan HTML, CSS, JavaScript, Python, dan framework Flask.',
+            'Mengintegrasikan MongoDB sebagai database untuk mendukung pengelolaan data aplikasi.',
+            'Mengimplementasikan fitur informasi layanan laundry, termasuk cuci komplet, setrika, dan cuci lipat.',
+            'Menyediakan informasi harga dan promo untuk membantu pelanggan memilih layanan sesuai kebutuhan.',
+            'Mengintegrasikan tombol pemesanan dengan WhatsApp agar pelanggan dapat langsung menghubungi pihak laundry.',
+            'Menyediakan informasi layanan antar-jemput untuk memudahkan pelanggan mengakses layanan laundry.',
+          ],
+
+          image: 'assets/projects/fsll-front.png',
+
+          images: ['assets/projects/fsl2-front.png', 'assets/projects/fsl3-front.png', 'assets/projects/fsl4-front.png'],
+
+          imageAlt: 'Website layanan dan pemesanan Forty Seven Laundry Pekanbaru',
+
+          tags: ['HTML', 'CSS', 'JavaScript', 'Python', 'Flask', 'MongoDB', 'Web Development', 'Responsive Web Design', 'Database Management', 'WhatsApp Integration'],
+
+          demo: '',
+          repo: '',
+        },
         //RUANG ILMU
         {
           title: 'Ruang Ilmu — Online Learning Platform UI/UX Design',
@@ -425,7 +490,7 @@ window.SITE = {
 
       items: [
         {
-          title: 'BNSP — Pengembang Web Pratama (Junior Web Developer)',
+          title: 'BNSP - Pengembang Web Pratama (Junior Web Developer)',
 
           description: 'Mengikuti uji kompetensi BNSP skema Junior Web Developer melalui praktik pengembangan aplikasi berbasis web.',
 
@@ -443,7 +508,7 @@ window.SITE = {
         },
 
         {
-          title: 'BNSP — Desain Grafis dan Desain Komunikasi',
+          title: 'BNSP - Desain Grafis dan Desain Komunikasi',
 
           description: 'Mengikuti uji kompetensi BNSP skema UI/UX Design melalui perancangan aplikasi mobile kursus online “Ruang Ilmu”.',
 
@@ -492,7 +557,7 @@ window.SITE = {
         },
 
         {
-          title: 'MSIB Batch 7 — Full Stack Web Development',
+          title: 'MSIB Batch 7 - Full Stack Web Development',
 
           description: 'Mengikuti program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 di PT Global Investment Institusi (LearningX) dengan fokus pembelajaran Full Stack Web Development.',
 
@@ -525,7 +590,7 @@ window.SITE = {
         },
 
         {
-          title: 'TOEFL — UPT Bahasa Universitas Muhammadiyah Riau',
+          title: 'TOEFL - UPT Bahasa Universitas Muhammadiyah Riau',
 
           description: 'Sertifikat TOEFL yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
           summary: 'Sertifikat hasil pengukuran kemampuan bahasa Inggris yang diterbitkan oleh UPT Bahasa Universitas Muhammadiyah Riau.',
@@ -541,10 +606,10 @@ window.SITE = {
         },
 
         {
-          title: 'Microsoft Excel — Master Lookup Training',
+          title: 'Microsoft Excel - Master Lookup Training',
 
           description:
-            'Mengikuti pelatihan Microsoft Excel — Master Lookup Training yang berfokus pada penguasaan fungsi Lookup dalam pencarian, pencocokan, dan pengambilan data dari tabel referensi. Materi mencakup VLOOKUP, HLOOKUP, INDEX, MATCH, kombinasi INDEX + MATCH, dan XLOOKUP. Pemahaman setiap fungsi diperkuat melalui penyelesaian beberapa study case sebagai praktik penerapan rumus dalam pengolahan data spreadsheet.',
+            'Mengikuti pelatihan Microsoft Excel - Master Lookup Training yang berfokus pada penguasaan fungsi Lookup dalam pencarian, pencocokan, dan pengambilan data dari tabel referensi. Materi mencakup VLOOKUP, HLOOKUP, INDEX, MATCH, kombinasi INDEX + MATCH, dan XLOOKUP. Pemahaman setiap fungsi diperkuat melalui penyelesaian beberapa study case sebagai praktik penerapan rumus dalam pengolahan data spreadsheet.',
 
           summary:
             'Pelatihan Microsoft Excel yang berfokus pada penguasaan fungsi Lookup untuk menelusuri dan mengambil data dari tabel referensi. Pembelajaran mencakup fungsi VLOOKUP, HLOOKUP, INDEX, MATCH, INDEX + MATCH, dan XLOOKUP, disertai praktik penyelesaian study case.',
@@ -563,7 +628,7 @@ window.SITE = {
             'Memahami sintaks, parameter, kelebihan, dan keterbatasan setiap fungsi Lookup, termasuk perbedaan pencarian vertikal dan horizontal serta fleksibilitas penggunaan INDEX + MATCH dan XLOOKUP.',
           ],
           image: 'assets/certificates/ridhoarya.jpg',
-          imageAlt: 'Dokumentasi pelatihan Microsoft Excel — Master Lookup Training',
+          imageAlt: 'Dokumentasi pelatihan Microsoft Excel - Master Lookup Training',
 
           tags: ['Microsoft Excel', 'Data Management', 'Data Processing', 'VLOOKUP', 'HLOOKUP', 'INDEX', 'MATCH', 'INDEX + MATCH', 'XLOOKUP', 'Spreadsheet', 'Lookup Functions', 'Study Case', 'Data Retrieval', '2026'],
 
@@ -572,7 +637,7 @@ window.SITE = {
         },
 
         {
-          title: 'Teknologi Informasi dan Komunikasi — UI/UX Design and Development',
+          title: 'Teknologi Informasi dan Komunikasi - UI/UX Design and Development',
 
           description: 'Mengikuti pelatihan UI/UX Design and Development di LearningX (PT Global Investment Institusi) dengan fokus pada perancangan antarmuka dan pengalaman pengguna untuk produk digital.',
 
@@ -603,7 +668,7 @@ window.SITE = {
         },
 
         {
-          title: 'Teknologi Informasi dan Komunikasi — 3D Game Animation',
+          title: 'Teknologi Informasi dan Komunikasi - 3D Game Animation',
 
           description: 'Mengikuti pelatihan 3D Game Animation di LearningX (PT Global Investment Institusi) dengan fokus pada pengenalan dan penerapan teknik animasi 3D untuk pengembangan game.',
 
@@ -634,12 +699,12 @@ window.SITE = {
         },
 
         {
-          title: 'Seminar Data Analysis — Data is The New OiL',
+          title: 'Seminar Data Analysis - Data is The New OiL',
 
           description: 'Mengikuti Seminar Data Analysis sebagai peserta dengan tema "Data is The New Oil" yang membahas prospek profesi Data Analyst serta peran analisis data dalam mengikuti perkembangan teknologi di era digital.',
 
           summary:
-            'Berpartisipasi sebagai peserta dalam Seminar Data Analysis bertema "Data is The New Oil". Kegiatan ini mengangkat topik mengenai profesi Data Analyst sebagai salah satu bidang yang menjanjikan seiring dengan kemajuan teknologi. Keikutsertaan dalam seminar ini menjadi bagian dari upaya memperluas wawasan mengenai perkembangan dunia data dan relevansinya terhadap kebutuhan di era digital.',
+            'Berpartisipasi sebagai peserta dalam Seminar Data Analysis bertema "Data is The New Oil". Kegiatan ini mengangkat topik mengenai profesi Data Analyst sebagai salah satu bidang yang menjanjikan seiring dengan kemajuan teknologi. Keikutsertaan dalam seminar ini menjadi bagian dari upaya memperluas wawasan mengenai perkembangan dunia data dan relevansinya terhadap kebutuhan di era digital,',
 
           features: [
             'Wawasan Profesi Data Analyst: Mengikuti pembahasan mengenai prospek profesi Data Analyst sebagai bidang yang memiliki peluang di tengah perkembangan teknologi dan meningkatnya kebutuhan pemanfaatan data.',
@@ -776,7 +841,7 @@ window.SITE = {
           repo: '',
         },
         {
-          title: 'Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) – Selat Guntung',
+          title: 'Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) - Selat Guntung',
 
           description:
             'Mengikuti kegiatan Kuliah Kerja Nyata Muhammadiyah Aisyiyah (KKN MAs) di Selat Guntung sebagai bagian dari pengalaman pengabdian kepada masyarakat. Kegiatan ini menjadi kesempatan untuk memperoleh pengalaman pembelajaran di luar lingkungan kampus melalui keterlibatan dalam program Kuliah Kerja Nyata bersama masyarakat.',
@@ -803,12 +868,12 @@ window.SITE = {
 
       items: [
         {
-          title: 'MSIB Batch 7 — Full Stack Web Development',
+          title: 'MSIB Batch 7 - Full Stack Web Development',
 
           description: 'Mengikuti program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 di PT Global Investment Institusi (LearningX) dengan fokus pembelajaran Full Stack Web Development.',
 
           summary:
-            'Terpilih sebagai salah satu peserta dari Universitas Muhammadiyah Riau dalam program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 yang diselenggarakan oleh Kemendikbudristek, dengan mitra PT Global Investment Institusi (LearningX) pada bidang Full Stack Web Development. Program ini memberikan kesempatan untuk mengembangkan kompetensi di bidang teknologi informasi melalui pembelajaran intensif, praktik pengembangan aplikasi web, serta pengerjaan proyek berbasis studi kasus nyata selama satu semester.',
+            'Terpilih sebagai salah satu peserta dari Universitas Muhammadiyah Riau dalam program Magang dan Studi Independen Bersertifikat (MSIB) Batch 7 yang diselenggarakan oleh Kemendikbudristek, dengan mitra PT Global Investment Institusi (LearningX) pada bidang Full Stack Web Development. Program ini memberikan kesempatan untuk mengembangkan kompetensi di bidang teknologi informasi melalui pembelajaran intensif, praktik pengembangan aplikasi web, serta pengerjaan proyek berbasis studi kasus nyata selama satu semester,',
 
           features: [
             'Front-End Development: Mempelajari dan menerapkan HTML, CSS, JavaScript, dan Bootstrap untuk membangun struktur, tampilan, serta interaksi antarmuka aplikasi web.',
@@ -836,7 +901,7 @@ window.SITE = {
         },
 
         {
-          title: 'Publikasi Ilmiah — Kontributor UI/UX Design SIMBEKA',
+          title: 'Publikasi Ilmiah - Kontributor UI/UX Design SIMBEKA',
 
           description: 'Berkontribusi dalam proses analisis kebutuhan dan perancangan UI/UX Design Sistem Informasi Bimbingan Konseling (SIMBEKA) berbasis web pada SMK Muhammadiyah 3 Pekanbaru sebelum tahap implementasi sistem.',
 
@@ -868,7 +933,7 @@ window.SITE = {
           repo: '',
         },
         {
-          title: 'Publikasi Ilmiah — Penulis Keempat',
+          title: 'Publikasi Ilmiah - Penulis Keempat',
 
           description:
             'Berpartisipasi sebagai penulis keempat dalam publikasi ilmiah yang membahas peran Pendidikan Kewarganegaraan dalam pembentukan karakter individu yang bertanggung jawab, kritis, dan peduli terhadap lingkungan sosial.',
