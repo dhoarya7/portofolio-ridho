@@ -45,12 +45,12 @@ window.SITE = {
   hero: {
     welcome: 'Halo, Saya Ridho Arya Farliando.',
 
-    headline: 'Information Systems Graduate | Database & Web Application Development',
+    headline: 'Information Systems Graduate | Web Application Development & Database',
 
     description:
       'Fresh graduate S1 Sistem Informasi Universitas Muhammadiyah Riau dengan IPK 3,84/4,00. Terbiasa mengidentifikasi permasalahan, menganalisis kebutuhan pengguna, merancang solusi digital, hingga menguji dan mengevaluasi sistem, serta mengembangkan aplikasi web dengan PHP, Laravel, dan MySQL.',
 
-    roles: ['Junior Web Developer', 'Database Management', 'System Documentation', 'UI/UX Design'],
+    roles: ['Web Developer', 'Database Management', 'System Documentation', 'UI/UX Design'],
 
     primaryButton: 'Jelajahi Proyek Saya',
     secondaryButton: 'Hubungi Saya',
