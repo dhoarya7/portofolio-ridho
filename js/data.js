@@ -171,7 +171,7 @@ window.SITE = {
     title: 'Get to Know Me Better',
     description: 'Pindai QR Code atau klik tombol untuk melihat CV saya.',
     buttonText: 'View My CV',
-    url: 'https://drive.google.com/file/d/1UwOtn7-tW1brpl_8mi3QxB4qYCN4zkZo/view?usp=sharing',
+    url: 'https://drive.google.com/file/d/1MU0QEkQ5CPKccWjjbt4M7cJZtBwNNKHd/view?usp=sharing',
     baseUrl: '', // isi domain asli setelah deploy, mis. 'https://namadomain.com'
   },
 
